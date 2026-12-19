@@ -1,0 +1,12 @@
+From: ParcelFast <no-reply@parcelfast-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: How did we do? Your parcel was delivered
+Date: Mon, 14 Apr 2025 13:30:00 +0000
+
+Hi Alex,
+
+Your parcel PF-55102 was delivered today at 11:42 and signed for at reception.
+
+How did we do? Could you take 30 seconds to rate your delivery?
+
+This mailbox is not monitored.

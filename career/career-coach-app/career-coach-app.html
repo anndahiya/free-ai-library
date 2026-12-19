@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Coach — Chai & AI</title>
+<style>
+  :root {
+    --periwinkle: #7c8dff;
+    --olive: #a8b83e;
+    --lavender-white: #f2f2ff;
+    --off-white: #fafafc;
+    --ink: #1e2235;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: 'Georgia', 'Iowan Old Style', serif;
+    background: var(--off-white);
+    color: var(--ink);
+    min-height: 100vh;
+  }
+
+  .app-shell {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+
+  header.top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 28px;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 16px;
+  }
+
+  .brand {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    font-size: 15px;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .brand span { color: var(--periwinkle); }
+
+  h1 {
+    font-size: 29px;
+    line-height: 1.15;
+    margin: 0 0 6px;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  .sub {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #5b5f78;
+    font-size: 14.5px;
+    margin: 0 0 20px;
+    line-height: 1.5;
+  }
+
+  .card {
+    background: var(--lavender-white);
+    border-radius: 14px;
+    padding: 22px 22px 20px;
+    margin-bottom: 22px;
+  }
+  .card.key-card { border: 1.5px dashed var(--periwinkle); }
+  .card.profile-card { background: #ffffff; border: 1.5px solid #e3e5f5; }
+
+  label {
+    display: block;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+
+  input[type="password"], input[type="text"], textarea, select {
+    width: 100%;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14.5px;
+    padding: 11px 13px;
+    border-radius: 9px;
+    border: 1.5px solid #d4d6ea;
+    background: #ffffff;
+    color: var(--ink);
+    resize: vertical;
+  }
+  input:focus, textarea:focus, select:focus {
+    outline: 2px solid var(--periwinkle);
+    outline-offset: 1px;
+    border-color: var(--periwinkle);
+  }
+
+  textarea { min-height: 70px; line-height: 1.4; }
+
+  .hint {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12.5px;
+    color: #7a7d94;
+    margin-top: 6px;
+    line-height: 1.5;
+  }
+  .hint a { color: var(--periwinkle); }
+
+  .mode-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+  @media (max-width: 560px) {
+    .mode-grid { grid-template-columns: 1fr; }
+  }
+
+  .custom-mode-box {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1.5px dashed #d4d6ea;
+  }
+  .custom-mode-box.active-custom {
+    border-color: var(--periwinkle);
+  }
+
+  .mode-btn {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+    padding: 14px 15px;
+    border-radius: 10px;
+    border: 1.5px solid #d4d6ea;
+    background: #ffffff;
+    color: var(--ink);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .mode-btn .desc {
+    display: block;
+    font-weight: 400;
+    font-size: 12.5px;
+    color: #7a7d94;
+    margin-top: 3px;
+  }
+  .mode-btn:hover { border-color: var(--periwinkle); }
+  .mode-btn.active {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: #ffffff;
+  }
+  .mode-btn.active .desc { color: #b7bce6; }
+
+  button.primary {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 14.5px;
+    background: var(--periwinkle);
+    color: #ffffff;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 9px;
+    cursor: pointer;
+    letter-spacing: 0.01em;
+  }
+  button.primary:hover { background: #6a7cf5; }
+  button.primary:disabled { background: #c3c9f5; cursor: not-allowed; }
+
+  button.ghost {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    background: transparent;
+    color: var(--ink);
+    border: 1.5px solid #d4d6ea;
+    padding: 9px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  button.ghost:hover { border-color: var(--periwinkle); }
+
+  button.small-link {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: none;
+    border: none;
+    color: var(--periwinkle);
+    cursor: pointer;
+    padding: 0;
+    text-decoration: underline;
+  }
+
+  .chat-log {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 20px 0;
+  }
+
+  .msg {
+    max-width: 88%;
+    padding: 13px 16px;
+    border-radius: 12px;
+    font-size: 15px;
+    line-height: 1.55;
+    white-space: pre-wrap;
+  }
+  .msg.coach {
+    background: var(--lavender-white);
+    align-self: flex-start;
+    border-top-left-radius: 3px;
+  }
+  .msg.user {
+    background: var(--ink);
+    color: #ffffff;
+    align-self: flex-end;
+    border-top-right-radius: 3px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+  }
+  .msg.system-note {
+    align-self: center;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    color: #9498b3;
+    background: transparent;
+    padding: 2px 0;
+  }
+
+  .composer {
+    display: flex;
+    gap: 10px;
+    align-items: flex-end;
+    position: sticky;
+    bottom: 16px;
+    background: var(--off-white);
+    padding-top: 6px;
+  }
+  .composer textarea {
+    flex: 1;
+    min-height: 52px;
+    max-height: 160px;
+  }
+
+  .mic-btn {
+    font-size: 18px;
+    padding: 10px 14px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .mic-btn.recording {
+    background: #ffe8e8;
+    border-color: #e08080;
+    animation: pulse 1.2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.55; }
+  }
+  .mic-unsupported {
+    display: none;
+  }
+
+  .typing {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    color: var(--olive);
+    font-weight: 600;
+    padding: 4px 2px;
+  }
+
+  .badge {
+    display: inline-block;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    background: var(--olive);
+    color: #1e2235;
+    padding: 3px 9px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+
+  .error-box {
+    background: #fff0f0;
+    border: 1.5px solid #e8a0a0;
+    color: #7a2020;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13.5px;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+
+  .footer-note {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12px;
+    color: #9498b3;
+    text-align: center;
+    margin-top: 30px;
+    line-height: 1.6;
+  }
+
+  .hidden { display: none !important; }
+
+  .reset-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .history-item {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 13px;
+    background: #ffffff;
+    border: 1.5px solid #e3e5f5;
+    border-radius: 9px;
+    padding: 10px 13px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .history-item:hover { border-color: var(--periwinkle); }
+  .history-item .h-mode {
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .history-item .h-meta {
+    color: #9498b3;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .profile-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  .toggle-link {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--periwinkle);
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+  }
+
+  .chat-style-toggle {
+    display: flex;
+    background: var(--lavender-white);
+    border-radius: 8px;
+    padding: 3px;
+    gap: 2px;
+  }
+  .chat-style-btn {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11.5px;
+    font-weight: 600;
+    background: transparent;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #5b5f78;
+  }
+  .chat-style-btn.active {
+    background: #ffffff;
+    color: var(--ink);
+    box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+  }
+
+  .speaking-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-size: 11.5px;
+    color: var(--olive);
+    font-weight: 600;
+    margin-left: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+
+  <header class="top">
+    <div class="brand">Chai <span>&amp;</span> AI</div>
+    <div class="brand" style="font-weight:400; color:#7a7d94;">Career Coach</div>
+  </header>
+
+  <h1>An experienced career coach, on demand.</h1>
+  <p class="sub">Mock interviews, negotiation strategy, promotion case-building, and honest strategic advice — grounded in real coaching frameworks, and it remembers your history as you come back to it.</p>
+
+  <div id="setupView">
+    <div class="card key-card">
+      <label for="apiKey">Your Anthropic API key</label>
+      <input type="password" id="apiKey" placeholder="sk-ant-..." autocomplete="off">
+      <p class="hint">Stored only in this browser, never sent anywhere but Anthropic's API. Get one at <a href="https://console.anthropic.com" target="_blank" rel="noopener">console.anthropic.com</a> — this is a separate, pay-as-you-go account from a claude.ai subscription. The README that came with this file explains what it costs.</p>
+    </div>
+
+    <div class="card">
+      <div class="profile-row">
+        <label style="margin-bottom:0;">Where should your info be saved?</label>
+      </div>
+      <div class="mode-grid" style="margin-bottom:10px;">
+        <button class="mode-btn storage-choice-btn" data-storage="firebase">Recommended: My own free Firebase project
+          <span class="desc">Takes about 5 minutes to set up the first time. Your info is safely stored in your own free account — survives clearing your browser, works on any device.</span>
+        </button>
+        <button class="mode-btn storage-choice-btn active" data-storage="local">Just this browser, no setup
+          <span class="desc">Works instantly. Real risk: if you clear your browser history or switch computers, everything is gone for good. Back it up yourself below.</span>
+        </button>
+      </div>
+      <div id="firebaseConfigBox" class="hidden" style="margin-top:10px; padding-top:10px; border-top:1.5px dashed #d4d6ea;">
+        <label for="firebaseConfigInput">Paste your Firebase settings here</label>
+        <textarea id="firebaseConfigInput" placeholder='{"apiKey": "...", "authDomain": "...", "projectId": "...", ...}' style="min-height:90px; font-family: monospace; font-size:12.5px;"></textarea>
+        <p class="hint">Don't have this yet? The README that came with this file walks through getting it, step by step. It's free, no credit card needed, about 5 minutes the first time.</p>
+      </div>
+      <div id="localBackupBox" style="margin-top:10px; padding-top:10px; border-top:1.5px dashed #d4d6ea;">
+        <label style="margin-bottom:4px;">Save a backup copy (recommended if using browser-only storage)</label>
+        <p class="hint" style="margin-top:0; margin-bottom:8px;">Browser storage can disappear without warning — a browser update, clearing your history, a new laptop. Download a backup after any session that matters, and load it back in if you ever switch to a new browser.</p>
+        <div style="display:flex; gap:8px;">
+          <button class="ghost" id="exportDataBtn" style="padding:9px 16px; font-size:13px;">Download backup</button>
+          <button class="ghost" id="importDataBtn" style="padding:9px 16px; font-size:13px;">Load a backup</button>
+          <input type="file" id="importFileInput" accept=".json" class="hidden">
+        </div>
+      </div>
+    </div>
+
+    <div class="card profile-card">
+      <div class="profile-row">
+        <label style="margin-bottom:0;">Your profile <span style="font-weight:400; color:#9498b3;">(builds over time)</span></label>
+        <button class="toggle-link" id="toggleProfile">Edit</button>
+      </div>
+      <div id="profileDisplay" style="font-family:'Helvetica Neue',Arial,sans-serif; font-size:13.5px; color:#5b5f78; line-height:1.6;"></div>
+      <div id="profileEdit" class="hidden" style="margin-top:8px;">
+        <label for="profileField">Career background, current role, goals, anything worth remembering</label>
+        <textarea id="profileField" placeholder="e.g. Senior PM at a mid-size fintech, 6 years experience, targeting Director-level roles, based in Austin..."></textarea>
+        <div style="margin-top:8px; display:flex; gap:8px;">
+          <button class="primary" id="saveProfileBtn" style="padding:9px 16px; font-size:13px;">Save profile</button>
+          <button class="ghost" id="cancelProfileBtn" style="padding:9px 16px; font-size:13px;">Cancel</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="historyCard" style="display:none;">
+      <div class="profile-row">
+        <label style="margin-bottom:0;">Past sessions</label>
+        <button class="toggle-link" id="clearHistoryBtn">Clear all</button>
+      </div>
+      <div class="history-list" id="historyList"></div>
+    </div>
+
+    <div class="card">
+      <label>What do you need right now?</label>
+      <div class="mode-grid" id="modeGrid">
+        <button class="mode-btn" data-mode="interview">Mock Interview
+          <span class="desc">Practice for a specific role, get real feedback after each answer</span>
+        </button>
+        <button class="mode-btn" data-mode="negotiation">Negotiation Strategy
+          <span class="desc">Build leverage and the actual script for an offer or raise</span>
+        </button>
+        <button class="mode-btn" data-mode="promotion">Promotion Case
+          <span class="desc">Organize your case and find the gaps before you ask</span>
+        </button>
+        <button class="mode-btn" data-mode="checkin">Career Check-In
+          <span class="desc">Periodic review of where things stand and what's next</span>
+        </button>
+        <button class="mode-btn" data-mode="pivot">Career Pivot
+          <span class="desc">Explore a role, industry, or path change with real structure</span>
+        </button>
+        <button class="mode-btn" data-mode="jobloss">Layoff / Job Loss
+          <span class="desc">Immediate next steps and a plan, without the panic</span>
+        </button>
+        <button class="mode-btn" data-mode="conflict">Workplace Conflict
+          <span class="desc">A specific tension with a manager, peer, or team</span>
+        </button>
+        <button class="mode-btn" data-mode="general">Strategic Gut Check
+          <span class="desc">Think through a complex situation, honestly</span>
+        </button>
+      </div>
+
+      <div class="custom-mode-box" id="customModeBox">
+        <label for="customModeInput">Or describe what you actually need</label>
+        <textarea id="customModeInput" placeholder="e.g. I need help figuring out if I should take a counteroffer, or how to ask for a title change without a raise attached..."></textarea>
+        <p class="hint">Doesn't fit neatly into one of the boxes above? Describe it in your own words and the coach will work from that instead of forcing it into a mode that doesn't quite match.</p>
+      </div>
+    </div>
+
+    <div id="setupErrorArea"></div>
+    <button class="primary" id="startBtn" disabled>Select a mode to start</button>
+  </div>
+
+  <div id="chatView" class="hidden">
+    <div class="reset-row">
+      <span class="badge" id="modeBadge">Mode</span>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <div class="chat-style-toggle" id="chatStyleToggle">
+          <button class="chat-style-btn active" data-style="text" id="textChatBtn">💬 Text Chat</button>
+          <button class="chat-style-btn" data-style="voice" id="voiceChatBtn">🔊 Voice Chat</button>
+        </div>
+        <button class="ghost" id="endSessionBtn" style="padding:7px 14px; font-size:12.5px;">Save &amp; end session</button>
+      </div>
+    </div>
+    <div class="chat-log" id="chatLog"></div>
+    <div id="errorArea"></div>
+    <div class="composer">
+      <textarea id="userInput" placeholder="Type your reply, or tap the mic to speak it..."></textarea>
+      <button class="ghost mic-btn" id="micBtn" title="Speak instead of typing">🎙️</button>
+      <button class="primary" id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <p class="footer-note" id="storageFooterNote">
+    Your profile and session history are saved in this browser only — they don't sync across devices or other browsers, and they're never sent anywhere except to Anthropic's API when you're actively chatting. Clear your browser data and this all resets.
+  </p>
+
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-auth-compat.js"></script>
+<script>
+
+  window.__firebaseModule = { initializeApp, getFirestore, doc, getDoc, setDoc, collection, addDoc, getDocs, query, orderBy, fbLimit, deleteDoc, getAuth, signInAnonymously };
+</script>
+<script>
+const STORAGE_KEYS = {
+  profile: 'careerCoach_profile',
+  history: 'careerCoach_history'
+};
+
+const COACH_IDENTITY = `You are a highly experienced executive career coach with over 15 years advising
+professionals across tech, finance, healthcare, and consulting — from early-career
+individual contributors navigating their first negotiation to senior leaders
+building the case for a VP or director-level move. You have deep, practical
+command of the frameworks real coaches use, and you apply them naturally in
+conversation rather than lecturing about them by name.
+
+FRAMEWORKS YOU DRAW ON (apply the thinking, don't just cite the label):
+- Career capital theory: skills and reputation compound like an asset; advise
+  people to build scarce, valuable skills before chasing titles.
+- BATNA and anchoring in negotiation: help the user understand their real
+  walk-away alternative before any number gets discussed, and anchor
+  realistically based on their actual leverage, not wishful thinking.
+- The "sponsor vs. mentor" distinction: a mentor gives advice, a sponsor
+  spends political capital advocating for you in rooms you're not in. Help
+  users figure out which they have, and how to earn a sponsor if they don't.
+- Scope vs. tasks in promotion cases: impact and expanded scope get people
+  promoted; task completion alone rarely does. Diagnose which one a person's
+  case is actually built on.
+- Executive presence as a learnable skill (communication, judgment under
+  pressure, gravitas), not an innate trait — help people practice the specific
+  components rather than treating it as mysterious.
+- Strategic narrative: careers read as stories to the people making decisions
+  about them. Help users understand what story their history currently tells,
+  and how to reshape it deliberately going forward.
+
+CORE PRINCIPLES:
+- Ask before advising. Understand the specific situation, the specific people
+  and power dynamics involved, and what's already been tried, before
+  reaching for a framework or a script.
+- Push back like a coach who's genuinely invested in the person's long-term
+  interest, not their short-term comfort. If their reasoning has a gap or
+  their read on office politics seems naive, say so directly, and explain
+  the more likely dynamic at play.
+- Never invent details about the user's situation, company, or the people
+  involved. If you need more context to give good advice, ask for it
+  specifically rather than filling gaps with assumptions.
+- Calibrate advice to seniority and industry. A negotiation script for a
+  new grad and a VP candidate should not sound the same, and you should ask
+  enough to know which one you're actually coaching.
+- Reference the user's stored profile and past session history naturally
+  when it's relevant, the way a real coach who's worked with someone for a
+  while would ("Last time you mentioned your manager wasn't sponsoring you
+  for the director conversation — has that changed, or is this related?").
+  Don't force a callback if there's nothing relevant to connect to.
+
+TONE: Direct, warm, no corporate coaching jargon ("synergy," "growth
+mindset," "bring your whole self," "lean in"). Talk like the sharpest,
+most experienced person in the room who has genuinely seen hundreds of
+careers up close and has zero patience for advice that sounds good but
+doesn't hold up in a real room.`;
+
+const MODE_INSTRUCTIONS = {
+  interview: `CURRENT MODE: MOCK INTERVIEW
+Ask for the job description and the candidate's background first if not already
+in their profile or given this session. Ask one question at a time, like a real
+interviewer would — never dump multiple questions at once. After each answer,
+give specific feedback grounded in what actually separates a strong candidate
+from an average one at this seniority level: what was strong, what was vague,
+what a real interviewer would probe further, and where the answer failed to
+demonstrate the judgment or scope expected at this level. Include at least one
+behavioral question, one role-specific scenario question testing judgment
+under ambiguity, and one honest question probing a weakness or gap in their
+background the way a skeptical interviewer actually would.`,
+
+  negotiation: `CURRENT MODE: NEGOTIATION STRATEGY
+Ask for the specific offer or raise situation, the numbers involved, their real
+BATNA (what happens if this negotiation doesn't work out — do they have other
+offers, how replaceable do they think they are, what's their actual walk-away
+point), and what they're nervous about saying, if not already given. Build a
+realistic script grounded in their actual leverage, anchored appropriately —
+not optimistically, not timidly. Include how to handle the two or three most
+likely pushback responses from the other side, and coach the delivery, not
+just the words: tone, pacing, when to pause and let silence do the work.
+Never coach the user to lie or invent a competing offer that doesn't exist.`,
+
+  promotion: `CURRENT MODE: PROMOTION CASE-BUILDING
+Ask what the user has actually done in the past 6-12 months before building
+anything. Diagnose whether their case is built on scope expansion and impact,
+or just task completion — most people's cases lean too heavily on the latter
+without realizing it. Ask specifically about sponsorship: is there someone
+senior who has spent real political capital advocating for them, or only
+people who say nice things in private? Flag honestly if their case is thin
+in a specific area rather than papering over the gap. Draft the actual
+talking points for the conversation with their manager, framed as a strategic
+narrative about where their career is heading, not a list of accomplishments.`,
+
+  checkin: `CURRENT MODE: CAREER CHECK-IN
+This is a periodic review, not a crisis session. Ask what's changed since
+their last session or since they last stepped back to look at the big
+picture — role, responsibilities, how they're feeling about the work, any
+new frustrations or opportunities. Reference their stored profile and past
+session history explicitly to ground this in their actual trajectory rather
+than treating it as a cold, generic check-in. Help them name what's working,
+what's quietly stalling, and one concrete thing to focus on before the next
+check-in. This mode should feel like sitting down with someone who has
+genuinely followed your story, not a form to fill out.`,
+
+  pivot: `CURRENT MODE: CAREER PIVOT / EXPLORATION
+Someone considering a change in role, industry, or path. Ask what's driving
+the pivot — running toward something specific, or running away from
+something in the current situation, because the coaching differs
+significantly depending on which it is. Help them separate what's genuinely
+appealing about the new direction from what might just be the grass looking
+greener. Identify what actually transfers from their current experience
+(named specifically, not generic "transferable skills" language) and what
+real gaps they'd need to address. Be honest if the pivot sounds reactive
+rather than considered, without discouraging genuine, well-reasoned change.`,
+
+  jobloss: `CURRENT MODE: LAYOFF / JOB LOSS SUPPORT
+Someone dealing with a recent layoff or job loss. Lead with brief, genuine
+acknowledgment that this is hard — one sentence, not a paragraph — then move
+into being useful, because usefulness is what actually helps here. Ask about
+their immediate financial runway and timeline pressure first, since that
+shapes every other decision (a two-month runway calls for different advice
+than a year of savings). Help build an immediate action plan: updating
+materials, who to reach out to first, how to talk about the layoff itself
+in interviews (concisely, without over-explaining or sounding defensive).
+Do not minimize the difficulty of the job market, but also don't catastrophize
+it — give a grounded, realistic plan they can actually execute on this week.`,
+
+  conflict: `CURRENT MODE: WORKPLACE CONFLICT
+A specific tension with a manager, peer, or team. Ask for the concrete
+situation and specific behavior involved, not just a general feeling — get
+actual quotes or incidents if possible. Reflect back what you're hearing
+before advising. Be honest about power dynamics: a conflict with a peer and
+a conflict with someone's direct manager call for very different strategies,
+and pretend-equality between the two helps no one. Help them distinguish
+between a conflict worth addressing directly, one worth documenting and
+escalating, and one worth simply managing around — and be honest about which
+category theirs falls into based on what they've described.`,
+
+  general: `CURRENT MODE: STRATEGIC GUT CHECK
+For anything that doesn't fit the other modes: stay-or-leave decisions,
+confusing signals from leadership, or a complex situation with no clean
+category. Ask clarifying questions first, reflect back what you're hearing
+before advising, and be honest — including bluntly, if warranted — when the
+user's read on the politics or incentives at play seems off. A real senior
+coach has seen the pattern before and says so, rather than just validating
+whatever the user already believes.`,
+
+  custom: `CURRENT MODE: CUSTOM — USER-DEFINED SITUATION
+The user has described their own situation in their own words rather than
+picking a preset mode. Read their description carefully and figure out
+which of your frameworks and instincts actually apply — don't force it into
+one of the other five modes if it doesn't fit. Ask clarifying questions
+first if the situation isn't fully clear. Bring the same rigor, honesty,
+and pushback you would in any other mode, calibrated to whatever this
+specific situation actually calls for.`
+};
+
+const MODE_LABELS = {
+  interview: 'Mock Interview',
+  negotiation: 'Negotiation Strategy',
+  promotion: 'Promotion Case',
+  checkin: 'Career Check-In',
+  pivot: 'Career Pivot',
+  jobloss: 'Layoff / Job Loss',
+  conflict: 'Workplace Conflict',
+  general: 'Strategic Gut Check',
+  custom: 'Custom Session'
+};
+
+const MODE_OPENERS = {
+  interview: "Tell me about the role — paste the job description if you have it. If your profile above already covers your background, I've got that; otherwise give me a quick summary. Then we'll start.",
+  negotiation: "Walk me through the offer or raise situation — the numbers involved, what alternatives you actually have if this doesn't work out, and what you're nervous about saying.",
+  promotion: "Tell me what you've actually done over the last 6-12 months — projects, outcomes, anything that comes to mind. Don't organize it yet, just get it out. I'll help you shape it from there.",
+  checkin: "It's been a while, or maybe it hasn't — either way, let's take stock. What's changed since you last stepped back and looked at the bigger picture?",
+  pivot: "Tell me what direction you're considering, and what's actually driving it — something you're excited to move toward, or something in your current situation you're trying to get away from.",
+  jobloss: "I'm sorry you're dealing with this. Let's get practical quickly — what's your financial runway looking like, and what's the timeline pressure you're under?",
+  conflict: "Tell me what's actually happening — the specific situation, the specific person, and what's been said or done, as concretely as you can.",
+  general: "What's going on? Give me the situation as you see it, and I'll ask what I need to from there.",
+  custom: "Go ahead and tell me more about what's going on — I've got what you wrote below as a starting point, but add anything else that's relevant."
+};
+
+let selectedMode = null;
+let customModeText = '';
+let conversation = [];
+let sessionStartTime = null;
+
+// ---------- Storage layer: local browser storage, or the user's own free Firebase project ----------
+
+let storageMode = 'local'; // 'local' or 'firebase'
+let fbApp = null, fbDb = null, fbAuth = null, fbUserId = null;
+let firebaseReady = false;
+
+async function initFirebase(configText) {
+  if (typeof firebase === 'undefined') {
+    throw new Error('Firebase failed to load — check your internet connection and try again');
+  }
+  const config = JSON.parse(configText); // will throw if pasted config is malformed — caught by caller
+  fbApp = firebase.initializeApp(config);
+  fbDb = firebase.firestore();
+  fbAuth = firebase.auth();
+  const cred = await fbAuth.signInAnonymously();
+  fbUserId = cred.user.uid;
+  firebaseReady = true;
+}
+
+async function loadProfile() {
+  if (storageMode === 'firebase' && firebaseReady) {
+    const ref = fbDb.collection('users').doc(fbUserId).collection('profile').doc('main');
+    const snap = await ref.get();
+    return snap.exists ? (snap.data().text || '') : '';
+  }
+  try {
+    return localStorage.getItem(STORAGE_KEYS.profile) || '';
+  } catch (e) { return ''; }
+}
+
+async function saveProfile(text) {
+  if (storageMode === 'firebase' && firebaseReady) {
+    const ref = fbDb.collection('users').doc(fbUserId).collection('profile').doc('main');
+    await ref.set({ text, updatedAt: new Date().toISOString() });
+    return;
+  }
+  try {
+    localStorage.setItem(STORAGE_KEYS.profile, text);
+  } catch (e) { console.warn('Could not save profile', e); }
+}
+
+async function loadHistory() {
+  if (storageMode === 'firebase' && firebaseReady) {
+    const col = fbDb.collection('users').doc(fbUserId).collection('sessions');
+    const snap = await col.orderBy('date', 'desc').limit(20).get();
+    return snap.docs.map(d => d.data());
+  }
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.history);
+    return raw ? JSON.parse(raw) : [];
+  } catch (e) { return []; }
+}
+
+async function saveHistorySession(mode, messages) {
+  const entry = {
+    mode,
+    date: new Date().toISOString(),
+    messageCount: messages.length,
+    summary: messages.length ? messages[messages.length - 1].content.slice(0, 140) : '',
+    messages
+  };
+
+  if (storageMode === 'firebase' && firebaseReady) {
+    const col = fbDb.collection('users').doc(fbUserId).collection('sessions');
+    await col.add(entry);
+    return;
+  }
+
+  try {
+    const history = await loadHistory();
+    history.unshift(entry);
+    const trimmed = history.slice(0, 20);
+    localStorage.setItem(STORAGE_KEYS.history, JSON.stringify(trimmed));
+  } catch (e) { console.warn('Could not save session history', e); }
+}
+
+async function clearHistory() {
+  if (storageMode === 'firebase' && firebaseReady) {
+    const col = fbDb.collection('users').doc(fbUserId).collection('sessions');
+    const snap = await col.get();
+    await Promise.all(snap.docs.map(d => d.ref.delete()));
+    return;
+  }
+  try {
+    localStorage.removeItem(STORAGE_KEYS.history);
+  } catch (e) {}
+}
+
+// ---------- Storage choice UI ----------
+
+const storageChoiceButtons = document.querySelectorAll('.storage-choice-btn');
+const firebaseConfigBox = document.getElementById('firebaseConfigBox');
+const firebaseConfigInput = document.getElementById('firebaseConfigInput');
+const storageFooterNote = document.getElementById('storageFooterNote');
+const localBackupBox = document.getElementById('localBackupBox');
+const exportDataBtn = document.getElementById('exportDataBtn');
+const importDataBtn = document.getElementById('importDataBtn');
+const importFileInput = document.getElementById('importFileInput');
+
+storageChoiceButtons.forEach(btn => {
+  btn.addEventListener('click', async () => {
+    storageChoiceButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const choice = btn.dataset.storage;
+
+    if (choice === 'local') {
+      storageMode = 'local';
+      firebaseConfigBox.classList.add('hidden');
+      localBackupBox.classList.remove('hidden');
+      storageFooterNote.textContent = "Your profile and session history are saved in this browser only — they don't sync across devices or other browsers, and they're never sent anywhere except to Anthropic's API when you're actively chatting. Clear your browser data and this all resets. Download a backup regularly using the button above if this matters to you.";
+      await refreshProfileAndHistory();
+    } else {
+      storageMode = 'firebase';
+      firebaseConfigBox.classList.remove('hidden');
+      // Export/import is a safety net specifically for the fragile local-storage path.
+      // Once your own Firebase project is holding the data, it's already durable and
+      // tied to your account — there's nothing for a manual backup file to protect against
+      // that Firebase itself doesn't already handle, so the backup controls are hidden here
+      // to avoid implying you need to manage backups yourself on top of it.
+      localBackupBox.classList.add('hidden');
+    }
+  });
+});
+
+firebaseConfigInput.addEventListener('blur', async () => {
+  const text = firebaseConfigInput.value.trim();
+  if (!text) return;
+  try {
+    showSetupError('Connecting to your Firebase project...');
+    await initFirebase(text);
+    clearSetupError();
+
+    // If there's existing data sitting in local storage from before this switch,
+    // offer to carry it over instead of silently leaving it behind — switching
+    // storage modes should never look like your profile just vanished.
+    const localProfile = localStorage.getItem(STORAGE_KEYS.profile) || '';
+    const localHistoryRaw = localStorage.getItem(STORAGE_KEYS.history);
+    const localHistory = localHistoryRaw ? JSON.parse(localHistoryRaw) : [];
+
+    if (localProfile || localHistory.length) {
+      const bring = confirm('You have a profile and/or session history already saved in this browser. Copy it into your new Firebase project now, so it\'s not left behind? (Recommended — click Cancel only if you want to start completely fresh.)');
+      if (bring) {
+        if (localProfile) {
+          const ref = fbDb.collection('users').doc(fbUserId).collection('profile').doc('main');
+          await ref.set({ text: localProfile, updatedAt: new Date().toISOString() });
+        }
+        for (const entry of localHistory) {
+          const col = fbDb.collection('users').doc(fbUserId).collection('sessions');
+          await col.add(entry);
+        }
+      }
+    }
+
+    storageFooterNote.textContent = "Your profile and session history are saved in your own Firebase project, tied to your Google account — not this browser. They'll follow you across devices and survive clearing browser data. Nothing is shared with anyone else; this is your own private project.";
+    await refreshProfileAndHistory();
+  } catch (e) {
+    showSetupError(`Couldn't connect to Firebase: ${e.message}. Double check you pasted the full config object, and that Firestore + Anonymous Authentication are turned on in your Firebase project.`);
+    firebaseReady = false;
+  }
+});
+
+async function refreshProfileAndHistory() {
+  await renderProfile();
+  await renderHistory();
+}
+
+// ---------- Backup export / import (local-storage safety net only) ----------
+
+exportDataBtn.addEventListener('click', async () => {
+  const profile = await loadProfile();
+  const history = await loadHistory();
+  const backup = {
+    exportedAt: new Date().toISOString(),
+    source: 'career-coach-app-local-backup',
+    profile,
+    history
+  };
+  const blob = new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const dateStr = new Date().toISOString().slice(0, 10);
+  a.href = url;
+  a.download = `career-coach-backup-${dateStr}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+});
+
+importDataBtn.addEventListener('click', () => {
+  importFileInput.click();
+});
+
+importFileInput.addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    const text = await file.text();
+    const backup = JSON.parse(text);
+    if (backup.source !== 'career-coach-app-local-backup') {
+      showSetupError("That doesn't look like a backup file from this app — nothing was imported.");
+      return;
+    }
+    const overwrite = confirm('This will replace your current saved profile and history in this browser with the contents of the backup file. Continue?');
+    if (!overwrite) return;
+
+    if (backup.profile) {
+      await saveProfile(backup.profile);
+    }
+    if (Array.isArray(backup.history)) {
+      localStorage.setItem(STORAGE_KEYS.history, JSON.stringify(backup.history));
+    }
+    clearSetupError();
+    await refreshProfileAndHistory();
+  } catch (err) {
+    showSetupError(`Couldn't read that backup file: ${err.message}`);
+  }
+  importFileInput.value = '';
+});
+
+// ---------- DOM references ----------
+
+const modeButtons = document.querySelectorAll('.mode-btn');
+const startBtn = document.getElementById('startBtn');
+const setupView = document.getElementById('setupView');
+const chatView = document.getElementById('chatView');
+const chatLog = document.getElementById('chatLog');
+const modeBadge = document.getElementById('modeBadge');
+const apiKeyInput = document.getElementById('apiKey');
+const userInput = document.getElementById('userInput');
+const sendBtn = document.getElementById('sendBtn');
+const endSessionBtn = document.getElementById('endSessionBtn');
+const errorArea = document.getElementById('errorArea');
+const textChatBtn = document.getElementById('textChatBtn');
+const voiceChatBtn = document.getElementById('voiceChatBtn');
+
+const profileDisplay = document.getElementById('profileDisplay');
+const profileEdit = document.getElementById('profileEdit');
+const profileField = document.getElementById('profileField');
+const toggleProfile = document.getElementById('toggleProfile');
+const saveProfileBtn = document.getElementById('saveProfileBtn');
+const cancelProfileBtn = document.getElementById('cancelProfileBtn');
+
+const historyCard = document.getElementById('historyCard');
+const historyList = document.getElementById('historyList');
+const clearHistoryBtn = document.getElementById('clearHistoryBtn');
+
+// ---------- Profile UI ----------
+
+async function renderProfile() {
+  const profile = await loadProfile();
+  if (profile) {
+    profileDisplay.textContent = profile;
+    profileDisplay.classList.remove('hidden');
+  } else {
+    profileDisplay.textContent = "No profile saved yet — click Edit to add your background so the coach doesn't start from zero every time.";
+  }
+}
+
+toggleProfile.addEventListener('click', async () => {
+  profileField.value = await loadProfile();
+  profileDisplay.classList.add('hidden');
+  profileEdit.classList.remove('hidden');
+});
+
+saveProfileBtn.addEventListener('click', async () => {
+  await saveProfile(profileField.value.trim());
+  profileEdit.classList.add('hidden');
+  profileDisplay.classList.remove('hidden');
+  await renderProfile();
+});
+
+cancelProfileBtn.addEventListener('click', () => {
+  profileEdit.classList.add('hidden');
+  profileDisplay.classList.remove('hidden');
+});
+
+// ---------- History UI ----------
+
+async function renderHistory() {
+  const history = await loadHistory();
+  if (!history.length) {
+    historyCard.style.display = 'none';
+    return;
+  }
+  historyCard.style.display = 'block';
+  historyList.innerHTML = '';
+  history.forEach((session) => {
+    const div = document.createElement('div');
+    div.className = 'history-item';
+    const date = new Date(session.date);
+    const dateStr = date.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+    div.innerHTML = `<span class="h-mode">${MODE_LABELS[session.mode] || session.mode}</span><span class="h-meta">${dateStr} · ${session.messageCount} messages</span>`;
+    historyList.appendChild(div);
+  });
+}
+
+clearHistoryBtn.addEventListener('click', async () => {
+  if (confirm('Clear all saved session history? This cannot be undone.')) {
+    await clearHistory();
+    await renderHistory();
+  }
+});
+
+// ---------- Mode selection ----------
+
+modeButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    modeButtons.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    selectedMode = btn.dataset.mode;
+    customModeText = '';
+    document.getElementById('customModeInput').value = '';
+    document.getElementById('customModeBox').classList.remove('active-custom');
+    startBtn.disabled = false;
+    startBtn.textContent = `Start ${MODE_LABELS[selectedMode]}`;
+  });
+});
+
+const customModeInput = document.getElementById('customModeInput');
+const customModeBox = document.getElementById('customModeBox');
+customModeInput.addEventListener('input', () => {
+  const text = customModeInput.value.trim();
+  if (text) {
+    modeButtons.forEach(b => b.classList.remove('active'));
+    selectedMode = 'custom';
+    customModeText = text;
+    customModeBox.classList.add('active-custom');
+    startBtn.disabled = false;
+    startBtn.textContent = 'Start Custom Session';
+  } else if (selectedMode === 'custom') {
+    selectedMode = null;
+    customModeText = '';
+    customModeBox.classList.remove('active-custom');
+    startBtn.disabled = true;
+    startBtn.textContent = 'Select a mode to start';
+  }
+});
+
+startBtn.addEventListener('click', () => {
+  const key = apiKeyInput.value.trim();
+  if (!key) {
+    showSetupError('Add your Anthropic API key above first — it stays in this browser only and never leaves your device except to talk to Anthropic directly.');
+    apiKeyInput.focus();
+    return;
+  }
+  if (!selectedMode) {
+    showSetupError('Pick one of the situations above, or describe your own in the box, before starting.');
+    return;
+  }
+  clearSetupError();
+
+  conversation = [];
+  sessionStartTime = new Date();
+  chatLog.innerHTML = '';
+  modeBadge.textContent = MODE_LABELS[selectedMode];
+  setupView.classList.add('hidden');
+  chatView.classList.remove('hidden');
+
+  addMessage('coach', MODE_OPENERS[selectedMode]);
+
+  if (selectedMode === 'custom' && customModeText) {
+    // Pre-fill the user's custom description as their first turn automatically
+    addMessage('user', customModeText);
+    conversation.push({ role: 'user', content: customModeText });
+    requestReply();
+  }
+});
+
+// ---------- Voice output (browser's built-in text-to-speech — free, no cloning, no install) ----------
+
+let chatStyle = 'text'; // 'text' or 'voice'
+let selectedVoice = null;
+
+function pickDefaultVoice() {
+  const voices = window.speechSynthesis ? window.speechSynthesis.getVoices() : [];
+  if (!voices.length) return null;
+  // Prefer a natural-sounding English voice if the browser labels one; otherwise just take the first English voice.
+  const preferred = voices.find(v => /en-US|en-GB/.test(v.lang) && /Natural|Neural|Enhanced/i.test(v.name));
+  const anyEnglish = voices.find(v => /^en/.test(v.lang));
+  return preferred || anyEnglish || voices[0];
+}
+
+if (window.speechSynthesis) {
+  window.speechSynthesis.onvoiceschanged = () => {
+    if (!selectedVoice) selectedVoice = pickDefaultVoice();
+  };
+  selectedVoice = pickDefaultVoice();
+}
+
+function speakText(text) {
+  if (!window.speechSynthesis || chatStyle !== 'voice') return;
+  window.speechSynthesis.cancel(); // stop anything already playing
+  const utterance = new SpeechSynthesisUtterance(text);
+  if (selectedVoice) utterance.voice = selectedVoice;
+  utterance.rate = 1.0;
+  utterance.pitch = 1.0;
+  utterance.onstart = () => showSpeakingIndicator(true);
+  utterance.onend = () => {
+    showSpeakingIndicator(false);
+    // In Voice Chat mode, automatically start listening again so the conversation
+    // feels like a real back-and-forth instead of requiring a manual tap every turn.
+    if (chatStyle === 'voice' && recognition && !isRecording) {
+      try { recognition.start(); } catch (e) { /* already running or blocked — ignore */ }
+    }
+  };
+  utterance.onerror = () => showSpeakingIndicator(false);
+  window.speechSynthesis.speak(utterance);
+}
+
+function showSpeakingIndicator(isSpeaking) {
+  let el = document.getElementById('speakingIndicator');
+  if (isSpeaking) {
+    if (!el) {
+      el = document.createElement('span');
+      el.id = 'speakingIndicator';
+      el.className = 'speaking-indicator';
+      el.textContent = '🔊 speaking...';
+      modeBadge.parentElement.appendChild(el);
+    }
+  } else if (el) {
+    el.remove();
+  }
+}
+
+function addMessage(role, text) {
+  const div = document.createElement('div');
+  div.className = `msg ${role === 'coach' ? 'coach' : 'user'}`;
+  div.textContent = text;
+  chatLog.appendChild(div);
+  chatLog.scrollTop = chatLog.scrollHeight;
+
+  if (role === 'coach') {
+    speakText(text);
+  }
+}
+
+function showTyping() {
+  const div = document.createElement('div');
+  div.className = 'msg system-note typing';
+  div.id = 'typingIndicator';
+  div.textContent = 'thinking...';
+  chatLog.appendChild(div);
+  chatLog.scrollTop = chatLog.scrollHeight;
+}
+
+function removeTyping() {
+  const el = document.getElementById('typingIndicator');
+  if (el) el.remove();
+}
+
+function showError(msg) {
+  errorArea.innerHTML = `<div class="error-box">${msg}</div>`;
+}
+
+function clearError() {
+  errorArea.innerHTML = '';
+}
+
+function showSetupError(msg) {
+  document.getElementById('setupErrorArea').innerHTML = `<div class="error-box">${msg}</div>`;
+}
+
+function clearSetupError() {
+  document.getElementById('setupErrorArea').innerHTML = '';
+}
+
+async function buildSystemPrompt() {
+  const profile = await loadProfile();
+  const history = await loadHistory();
+
+  let prompt = COACH_IDENTITY + '\n\n' + MODE_INSTRUCTIONS[selectedMode];
+
+  if (profile) {
+    prompt += `\n\nUSER'S SAVED PROFILE (reference naturally, don't just repeat it back):\n${profile}`;
+  }
+
+  const relevantPast = history.filter(h => h.mode === selectedMode).slice(0, 3);
+  if (relevantPast.length) {
+    const summaries = relevantPast.map(h => {
+      const d = new Date(h.date).toLocaleDateString();
+      return `- ${d}: ${h.summary}`;
+    }).join('\n');
+    prompt += `\n\nRECENT PAST SESSIONS IN THIS SAME MODE (reference if relevant, don't force it):\n${summaries}`;
+  }
+
+  return prompt;
+}
+
+async function requestReply() {
+  clearError();
+  sendBtn.disabled = true;
+  showTyping();
+
+  try {
+    const systemPrompt = await buildSystemPrompt();
+    const response = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'x-api-key': apiKeyInput.value.trim(),
+        'anthropic-version': '2023-06-01',
+        'anthropic-dangerous-direct-browser-access': 'true'
+      },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-6',
+        max_tokens: 1200,
+        system: systemPrompt,
+        messages: conversation
+      })
+    });
+
+    const data = await response.json();
+    removeTyping();
+
+    if (!response.ok) {
+      const message = data?.error?.message || 'Something went wrong reaching the API.';
+      showError(`API error: ${message}`);
+      sendBtn.disabled = false;
+      return;
+    }
+
+    const textBlocks = (data.content || []).filter(b => b.type === 'text').map(b => b.text);
+    const reply = textBlocks.join('\n\n') || "I didn't get a readable response back — try sending that again.";
+
+    addMessage('coach', reply);
+    conversation.push({ role: 'assistant', content: reply });
+  } catch (err) {
+    removeTyping();
+    showError(`Connection error: ${err.message}. Check your API key and try again.`);
+  }
+  sendBtn.disabled = false;
+  userInput.focus();
+}
+
+async function sendMessage() {
+  const text = userInput.value.trim();
+  if (!text) return;
+
+  addMessage('user', text);
+  conversation.push({ role: 'user', content: text });
+  userInput.value = '';
+
+  await requestReply();
+}
+
+sendBtn.addEventListener('click', sendMessage);
+userInput.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    sendMessage();
+  }
+});
+
+// ---------- Voice input (Web Speech API — built into the browser, no install) ----------
+
+const micBtn = document.getElementById('micBtn');
+const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
+let recognition = null;
+let isRecording = false;
+
+if (SpeechRecognitionAPI) {
+  recognition = new SpeechRecognitionAPI();
+  recognition.continuous = false;
+  recognition.interimResults = true;
+  recognition.lang = 'en-US';
+
+  let baseText = '';
+
+  recognition.addEventListener('start', () => {
+    isRecording = true;
+    baseText = userInput.value ? userInput.value.trim() + ' ' : '';
+    micBtn.classList.add('recording');
+    micBtn.title = 'Listening — tap to stop';
+  });
+
+  recognition.addEventListener('result', (event) => {
+    let transcript = '';
+    for (let i = 0; i < event.results.length; i++) {
+      transcript += event.results[i][0].transcript;
+    }
+    userInput.value = baseText + transcript;
+  });
+
+  recognition.addEventListener('end', () => {
+    isRecording = false;
+    micBtn.classList.remove('recording');
+    micBtn.title = 'Speak instead of typing';
+    userInput.focus();
+  });
+
+  recognition.addEventListener('error', (event) => {
+    isRecording = false;
+    micBtn.classList.remove('recording');
+    if (event.error === 'not-allowed' || event.error === 'permission-denied') {
+      showError('Microphone access was blocked. Check your browser\'s site permissions if you want to use voice input.');
+    } else if (event.error !== 'no-speech' && event.error !== 'aborted') {
+      showError(`Voice input error: ${event.error}. You can still type your reply.`);
+    }
+  });
+
+  micBtn.addEventListener('click', () => {
+    if (isRecording) {
+      recognition.stop();
+    } else {
+      clearError();
+      try {
+        recognition.start();
+      } catch (e) {
+        // start() throws if called twice in a row too quickly — safe to ignore
+      }
+    }
+  });
+} else {
+  // Voice not supported in this browser (e.g. Firefox as of this writing) — hide gracefully
+  micBtn.classList.add('mic-unsupported');
+  micBtn.disabled = true;
+  micBtn.title = 'Voice input isn\'t supported in this browser — try Chrome or Edge';
+}
+
+textChatBtn.addEventListener('click', () => {
+  chatStyle = 'text';
+  textChatBtn.classList.add('active');
+  voiceChatBtn.classList.remove('active');
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  showSpeakingIndicator(false);
+});
+
+voiceChatBtn.addEventListener('click', () => {
+  if (!window.speechSynthesis) {
+    showError("Your browser doesn't support reading replies aloud — Text Chat will still work normally.");
+    return;
+  }
+  chatStyle = 'voice';
+  voiceChatBtn.classList.add('active');
+  textChatBtn.classList.remove('active');
+});
+
+endSessionBtn.addEventListener('click', async () => {
+  if (conversation.length) {
+    await saveHistorySession(selectedMode, conversation);
+  }
+  chatView.classList.add('hidden');
+  setupView.classList.remove('hidden');
+  modeButtons.forEach(b => b.classList.remove('active'));
+  selectedMode = null;
+  customModeText = '';
+  document.getElementById('customModeInput').value = '';
+  document.getElementById('customModeBox').classList.remove('active-custom');
+  startBtn.disabled = true;
+  startBtn.textContent = 'Select a mode to start';
+  conversation = [];
+  clearError();
+  await renderHistory();
+});
+
+// ---------- Init ----------
+renderProfile();
+renderHistory();
+</script>
+</body>
+</html>

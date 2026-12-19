@@ -1,0 +1,10 @@
+From: Office Team <office@northwind-example.com>
+To: All Staff <all@northwind-example.com>
+Subject: Office closed Friday 18 April
+Date: Mon, 14 Apr 2025 07:30:00 +0000
+
+Hi everyone,
+
+The office will be closed this Friday for the public holiday. The building reopens Monday at 8am. No action needed.
+
+Office Team

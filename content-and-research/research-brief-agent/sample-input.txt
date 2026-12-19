@@ -1,0 +1,1 @@
+QUESTION: What is the Model Context Protocol (MCP), and can a non-developer use it today? I want a brief I can read in five minutes. Assume I use the Claude desktop app on a Mac.

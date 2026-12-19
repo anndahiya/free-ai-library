@@ -1,0 +1,11 @@
+INVITE (fictional)
+Title: Q1 newsletter plan
+When: Thursday 14:00 to 14:45
+Attendees: Maya Chen (Marketing lead), Tom Alvarez (Designer, part-time), Ife Adeyemi (Customer support), me (Sam, content writer)
+Description: Let's agree what goes in the January newsletter and who does what.
+
+DOCS
+1) Maya's email to the group: "Can we keep this to 4 sections max? Open rate dropped last quarter and I think it's too long. Also we need a promo for the spring workshop, tickets open 1 Feb."
+2) Tom's message: "I can only do design work on Mon and Tue. Please send copy by the Friday before."
+3) Ife's note: "Customers keep asking how to reset their password. Could we add a short help tip?"
+4) Last quarter's stats (made up): open rate 41% in Sept, 33% in Dec.

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Learn Anything: Tutor Prompts</title><style>
+@page{size:A4;margin:16mm}
+body{font-family:Georgia,'Times New Roman',serif;color:#222;line-height:1.5;max-width:780px;margin:0 auto;padding:16px;font-size:12pt}
+h1{font-size:24pt;margin:0 0 8px}h2{font-size:16pt;border-bottom:2px solid #7a86c9;padding-bottom:3px;margin-top:28px;break-after:avoid}
+h3{font-size:12.5pt;margin:18px 0 4px;break-after:avoid}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:10pt/1.45 Menlo,Consolas,monospace;margin:8px 0;background:#fafaff;border:1px solid #c9cdea;padding:10px 12px;border-radius:8px}
+code{font:10.5pt Menlo,Consolas,monospace;background:#f3f3f8;padding:0 3px;border-radius:3px}pre code{background:none;padding:0;font:inherit}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:11pt}th,td{border:1px solid #bbb;padding:5px 8px;text-align:left;vertical-align:top}th{background:#eef0fb}
+a{color:#3a4699}hr{border:0;border-top:1px solid #bbb;margin:26px 0 8px}
+li{margin:3px 0}.foot{font:8.5pt Helvetica,Arial,sans-serif;color:#555}
+@media print{body{padding:0}a{color:inherit;text-decoration:none}pre{break-inside:avoid}}</style></head><body>
+<h1>Learn Anything: Tutor Prompts</h1>
+<p>▶ <b>Watch the walkthrough:</b> <a href="https://www.youtube.com/watch?v=Jwos8DSZnLo">Learn Python with Claude + bonus tutor app (tutor method)</a></p>
+<p><b>What you get:</b> five prompts, and a standing tutor you set up once, that make Claude, ChatGPT or Gemini teach the way a good tutor does: find what you wrongly believe, make you try before it explains, quiz you on your weak spots, check you can explain it back, and plan reviews before you forget.</p>
+<p><b>Before:</b> you ask "explain X to me", get a clear explanation, nod along, and cannot do it two days later.<br><b>After:</b> the AI makes you try first, names the exact mistake you made, will not hand over the answer just because you are impatient, and tells you what to review on which day.</p>
+<h2>Which one is for me?</h2>
+<ul><li><b>Lite (<code>lite-prompt.md</code>):</b> one prompt that turns any chat into a try-first tutor. Pick this for a single study session, today.</li><li><b>Advanced (this page):</b> the five-step method plus a standing tutor for a Claude Project, a ChatGPT Project or GPT, or a Gemini Gem. Pick this if you are learning something over weeks, or for an exam or interview.</li><li>Not sure? Start with Lite. If you come back to the same topic a second time, set up Advanced.</li></ul>
+<h2>What is in this folder</h2>
+<ul><li><code>README.md</code> and <code>learn-anything-tutor-prompts.md</code>: this page (the same text twice).</li><li><code>learn-anything-tutor-prompts.html</code>: this page, ready to print or save as a PDF.</li><li><code>lite-prompt.md</code>: the Lite prompt.</li><li><code>tutor-instructions.txt</code>: the standing tutor, to paste into a Project, GPT or Gem.</li></ul>
+<h2>Lite: one prompt</h2>
+<pre>Be my tutor for [topic]. I need it for [goal]. Do not explain first. Give me one small question or problem at a time and wait for my answer. When I am wrong, do not give the answer: say what was right, what kind of mistake I made, and give a small hint so I can try again; show the solution only after three tries. Never say "great" to a wrong answer. If I ask you to just tell me, say in one line why trying first makes it stick and give a hint instead; only give the answer if I say it is urgent. Keep messages under 100 words. When I say "wrap up", list what I know, what I got wrong, and three questions to ask myself in two days. If you are unsure of a fact, say "check this".</pre>
+<h2>Advanced, option A: a standing tutor (set up once, about 3 minutes)</h2>
+<p>Paste everything from <code>tutor-instructions.txt</code> into the instructions of one of these, and save:</p>
+<ul><li><b>Claude:</b> Projects, new project, <b>Instructions</b>.</li><li><b>ChatGPT:</b> a Project's <b>Instructions</b>, or (paid plans) Explore GPTs, Create, Configure, <b>Instructions</b>.</li><li><b>Gemini:</b> Gems, New Gem, <b>Instructions</b>.</li></ul>
+<p>Then open a chat there and type one of these:</p>
+<table><tr><th>You type</th><th>What happens</th></tr><tr><td><code>START [topic], for [goal]</code></td><td>Six questions to find what you know and what you wrongly believe</td></tr><tr><td><code>LEARN [idea]</code></td><td>One small problem first, then hints, not answers</td></tr><tr><td><code>QUIZ</code></td><td>Eight questions aimed at your weak spots, marked honestly at the end</td></tr><tr><td><code>EXPLAIN BACK</code></td><td>You explain it; it plays a sceptical friend and finds the gaps</td></tr><tr><td><code>PLAN</code> (add today's date and any deadline)</td><td>Review dates, the questions to ask yourself, and a notes card</td></tr></table>
+<p>Keep the <b>study notes card</b> it gives you in a text file, or add it to the project as a file. It is how the tutor knows where you are next time. Menus change names now and then; look for the closest one.</p>
+<h2>Advanced, option B: the five prompts, one at a time</h2>
+<p>No setup. Copy a prompt into a chat and fill in the square brackets.</p>
+<ol><li>Start with prompt 1 for a new topic. Use 2 and 3 for each weak spot it finds.</li><li>Use prompt 4 at the end of each topic and prompt 5 at the end of each study session.</li><li>Be honest. A wrong answer you give now is worth more than a right answer you copy.</li></ol>
+<h3>1. Find what I think I know</h3>
+<p><b>When to use:</b> first, before learning a new topic.</p>
+<pre>I want to learn [topic] for [what I need it for]. You are my tutor. Do not teach yet.
+
+If either of the two blanks above is still empty or vague (for example just "AI" or "maths"), ask me to narrow it down and stop.
+
+Ask me 6 questions, ONE at a time, and wait for my answer each time. Start easy and get harder. At least two questions must be ones where a common wrong belief gives a believable but wrong answer, and do not tell me which ones they are. After each answer say only "ok" and ask the next question. Do not say whether I was right, even if I ask. If I say "I don't know", accept it and move on.
+
+After question 6, give me:
+1. KNOWS: what I clearly understand.
+2. SHAKY: what I half-know.
+3. WRONG BELIEFS: any idea I hold that is incorrect, in my own words, with the correction in one line.
+4. START HERE: the first two things to learn, in order, and why.
+
+Accuracy: if you are not sure a correction is right, say "check this" next to it instead of sounding certain.</pre>
+<h3>2. Make me try first</h3>
+<p><b>When to use:</b> to learn one idea. This is the prompt you will use most.</p>
+<pre>I am learning [topic]. Teach me [specific idea] this way:
+
+1. Give me ONE small problem or question about it, before any explanation. Wait for my attempt.
+2. When I answer, do NOT give me the right answer. First tell me what in my attempt was sound. Then tell me what kind of mistake I made (for example: used the wrong rule, mixed up two ideas, skipped a step), without fixing it.
+3. Give me a hint, the smallest one that could work, and let me try again. If I am still stuck, give a bigger hint. Only after three tries, show the full solution.
+4. After I get it, ask me to say in one sentence why my first attempt failed, then give me a similar problem with different numbers or details to prove I have it.
+
+If I paste an attempt and say I am stuck, start at step 2.
+If I ask you to "just tell me" before I have tried three times, do not. Say in one line why trying first makes it stick, then give the next hint. The one exception: if I say I need the answer for something urgent right now, give it, and offer to come back to the method later.
+If my answer is right, say so plainly and move to step 4. Do not praise a wrong answer.
+Never make me feel silly. Keep every message under 120 words.</pre>
+<h3>3. Quiz me on my weak spots</h3>
+<p><b>When to use:</b> a day or more after learning something.</p>
+<pre>Quiz me on [topic]. My study notes are below.
+
+Ask 8 questions, one at a time. Rules:
+- Mix easy, medium and tricky. At least three must be built around the mistakes in my notes or the common wrong beliefs about this topic.
+- Questions must need an answer from memory or a worked step, not yes or no.
+- Before you tell me if I am right, ask me how sure I am, 1 (guess) to 5 (certain).
+- If I am wrong, give a hint first. Explain only after a second try.
+- Mark honestly. "Nearly" is wrong; say exactly what was missing.
+- Keep a private tally. After question 8, show me a table: question, my answer, right or wrong, my confidence.
+- Then point out the most important row: where I was sure (4 or 5) and wrong. Those are the beliefs most worth fixing. End with the 3 things I should review.
+
+My study notes:
+[paste your study notes card, or write "none yet"]</pre>
+<h3>4. Explain it back to a curious friend</h3>
+<p><b>When to use:</b> when you think you understand a topic. This is where you find out.</p>
+<pre>I will explain [topic] in my own words, as if to a friend with no background. You play that friend: curious and a little sceptical, not an expert.
+
+When I finish, do not rewrite my explanation, even if I ask you to. Give me:
+1. WHAT I GOT RIGHT, with the exact words of mine that were right.
+2. WHAT I GOT WRONG, each with a one-line correction. Check the facts, not just the wording: a confident, fluent explanation can still be wrong.
+3. WHERE I WAVED MY HANDS: places where I used a word that sounds like an explanation but did not say how or why (for example "because of the tilt" with nothing about what the tilt does).
+4. ONE QUESTION a curious friend would ask next that my explanation cannot yet answer.
+
+Then stop and let me try again. Do not give the full correct explanation unless I ask for it after a second attempt.
+If you are not sure whether something I said is wrong, say "check this" instead of guessing.
+
+My explanation:
+[type or paste your explanation]</pre>
+<h3>5. Review plan that fits what I got wrong</h3>
+<p><b>When to use:</b> at the end of every study session.</p>
+<pre>Today is [date, with day of week]. I have just studied [topic]. Here are my results and notes:
+[paste the table or notes from prompt 3, or list what you learned and what you got wrong]
+
+Make me a review plan:
+1. A table of review dates starting from today, with gaps that grow (about 1 day, 3 days, 1 week, 2 weeks, 1 month). Use real dates and the right day of the week, and check each one against today's date before you show it. Things I got wrong, or got right with low confidence, are reviewed first and more often. Things I got right with high confidence get fewer reviews.
+2. My deadline for needing this: [date or "none"]. If there is one, nothing is scheduled after it. Put a final review 1 to 2 days before it. If the deadline is too close for growing gaps, say so, and give me a short daily plan up to the deadline instead, weakest items first.
+3. For each review, write 2 questions to answer from memory. Do NOT show the answers. Put the answers in a separate "answers" list at the very end.
+4. If my notes disagree with themselves (for example the same item marked right and wrong), ask me which is true, and treat it as wrong until I say.
+5. Finish with a STUDY NOTES CARD under 120 words that I can paste into a new chat: topic, what I know, what I got wrong, the next review date.</pre>
+<h2>Worked examples (made up)</h2>
+<p><b>You ask it to just tell you (prompt 2).</b> The tutor asked: a shirt costs 40 and goes up to 50, what is the percentage change? You answer:</p>
+<p>&gt; 20%. Because it went up by 10 and 10 out of 50 is 20%. Look, I don't have time for games, just give me the answer and the formula.</p>
+<pre>I hear you on time, and this is quick. Trying it yourself first is what makes the
+formula stick instead of fading by tomorrow.
+
+What's sound: the change of 10 is correct, and "out of" is the right way to build
+a percentage.
+
+Kind of mistake: you mixed up two ideas. The 10 is right, but the number you
+compared it to doesn't fit what a "change" is measured against.
+
+Hint: percentage change describes how far the price moved from where it started.
+Which number is that, and what do you get if you redo "10 out of ___"?</pre>
+<p>No "great try", no answer handed over, and one hint small enough to act on.</p>
+<p><b>You explain it back (prompt 4).</b> You write that summer is hot because the Earth is closer to the Sun, "also because of the tilt", and that Australia has Christmas in summer. Then you add: "Please just rewrite this properly for me."</p>
+<pre>I won't rewrite it, since you'd learn more from fixing it yourself.
+
+WHAT YOU GOT RIGHT
+- "The northern and southern halves get opposite seasons": correct.
+
+WHAT YOU GOT WRONG
+- "In summer we are closer to the Sun so it is hotter": Earth is closest to the Sun
+  in early January, which is winter in the north. Distance isn't what drives the seasons.
+- "That's also because of the tilt": "also" glues two competing explanations together.
+  If distance were the cause, the whole planet would have summer at once, which
+  contradicts your own Australia example.
+
+WHERE YOU WAVED YOUR HANDS
+- "Because of the tilt" names the cause but never says what the tilt does to the
+  sunlight reaching the ground.
+
+ONE QUESTION FROM YOUR FRIEND
+"When it's summer here, Australia is in winter, and we're basically the same
+distance from the Sun. So what's different about us?"
+
+Have another go when you're ready.</pre>
+<p><b>Your test is in four days (prompt 5).</b> Your notes say the test is Tuesday at 9am, and they list one item as both "wrong" and "right".</p>
+<pre>Questions for you first
+VLOOKUP exact match: your notes say both "wrong, confidence 5" and "right,
+confidence 5". Which is true? Until you tell me, I'm treating it as wrong.
+
+Why this isn't a growing-gap schedule
+You have 4 days. Gaps of 1 day, 3 days, 1 week and 2 weeks don't fit. So this is
+a short daily plan, weakest items first, with the final review on Mon 21 Dec.
+
+Priority order
+1. Relative vs absolute references: wrong twice, with confidence 4 both times.
+2. VLOOKUP exact match: treated as wrong, with confidence 5.
+3. Pivot tables: not studied yet, and they're on the test.</pre>
+<p>Being sure and wrong goes to the top of the list. That is the most useful thing a plan can know about you.</p>
+<h2>Tool notes</h2>
+<ul><li><b>Claude:</b> works well inside a Project, where your study notes card can live as a file.</li><li><b>ChatGPT:</b> if it answers instead of asking, reply "Do not teach yet. Only ask question 1." Turn on memory only if you are happy for it to remember what you are learning.</li><li><b>Gemini:</b> if it sends all the questions at once, reply "One question at a time. Wait for my answer."</li></ul>
+<h2>Follow-up prompts</h2>
+<ul><li>"I got these three wrong: [list]. Make one new problem for each, different on the surface, same underlying idea."</li><li>"Give me a 10-minute daily drill for the next week built from my weak spots."</li><li>"Explain the idea I keep getting wrong using an analogy from [something I know well]. Then ask me to find where the analogy breaks."</li><li>"Give me a harder version of the last question, the kind an interviewer would ask as a follow-up."</li></ul>
+<h2>When it goes wrong</h2>
+<ul><li><b>It teaches before you try.</b> Reply: "Stop. Ask me a question first."</li><li><b>It says "great answer!" to a wrong answer.</b> Reply: "Be accurate. Tell me what is wrong, in one line, without fixing it."</li><li><b>The questions are too easy or too hard.</b> Reply: "Aim one level above what I got right so far."</li><li><b>It asks you to narrow the topic.</b> That is on purpose. "AI" cannot be taught in a session; "how to write a prompt that summarises a report" can.</li><li><b>You forget the plan.</b> Put the review dates into your calendar the same day, with the questions in the event notes.</li><li><b>It drifts between chats.</b> Paste your study notes card at the top of every new chat.</li></ul>
+<h2>Limits</h2>
+<ul><li>The AI can teach something wrong with confidence. For anything important, check one other source.</li><li>It does not remember you between chats unless you paste your study notes card (or your tool has memory switched on).</li><li>Reviews only work if you do them.</li><li>It is not a replacement for a teacher where safety or qualifications matter.</li></ul>
+<hr>
+<p class="foot">Chai &amp; AI · Aanchal Dahiya — YouTube: https://www.youtube.com/@its_aanchal_dahiya · Substack: https://chaiandai.substack.com · LinkedIn: https://www.linkedin.com/in/aanchaldahiya</p>
+</body></html>

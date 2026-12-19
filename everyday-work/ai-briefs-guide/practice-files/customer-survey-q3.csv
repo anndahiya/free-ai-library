@@ -1,0 +1,241 @@
+response_id,month,region,satisfaction_1to5,comment
+R0001,2026-09,South,3,Return label took ages to come through
+R0002,2026-08,North,3,"Order arrived four days late, no update"
+R0003,2026-07,North,3,Checkout crashed on my phone
+R0004,2026-09,North,3,App is slow to load
+R0005,2026-09,North,2,"Order arrived four days late, no update"
+R0006,2026-09,South,1,Checkout crashed on my phone
+R0007,2026-07,North,3,Checkout crashed on my phone
+R0008,2026-09,East,3,App is slow to load
+R0009,2026-07,South,2,Took over a week to arrive
+R0010,2026-08,East,3,App logs me out every time
+R0011,2026-09,East,2,Return label took ages to come through
+R0012,2026-09,East,2,Can't find order history in the app
+R0013,2026-07,West,1,Can't find order history in the app
+R0014,2026-09,North,5,Love the product range
+R0015,2026-09,East,1,Return label took ages to come through
+R0016,2026-08,North,2,Courier left the box in the rain
+R0017,2026-08,South,3,Can't find order history in the app
+R0018,2026-08,East,5,Love the product range
+R0019,2026-07,North,2,Courier left the box in the rain
+R0020,2026-09,North,3,Delivery window was missed twice
+R0021,2026-09,South,3,Return label took ages to come through
+R0022,2026-08,West,5,Love the product range
+R0023,2026-07,North,4,Customer service was really helpful
+R0024,2026-07,North,3,Took over a week to arrive
+R0025,2026-07,North,1,Still waiting on my refund after 3 weeks
+R0026,2026-07,East,3,Prices went up a lot this year
+R0027,2026-08,West,3,Delivery fee is too high for small orders
+R0028,2026-09,East,3,Tracking link never worked
+R0029,2026-07,North,3,Took over a week to arrive
+R0030,2026-09,North,5,"Easy to order, arrived fast"
+R0031,2026-09,South,3,Returns process is confusing
+R0032,2026-08,South,2,Checkout crashed on my phone
+R0033,2026-08,North,1,App is slow to load
+R0034,2026-09,East,5,"Easy to order, arrived fast"
+R0035,2026-09,South,1,Returns process is confusing
+R0036,2026-09,North,5,"Easy to order, arrived fast"
+R0037,2026-08,North,2,Tracking link never worked
+R0038,2026-08,North,5,Love the product range
+R0039,2026-07,North,2,Tracking link never worked
+R0040,2026-09,South,3,Returns process is confusing
+R0041,2026-09,North,1,App logs me out every time
+R0042,2026-07,West,2,Prices went up a lot this year
+R0043,2026-08,South,2,Took over a week to arrive
+R0044,2026-09,East,3,Courier left the box in the rain
+R0045,2026-09,South,4,"Great quality, will buy again"
+R0046,2026-07,North,4,Customer service was really helpful
+R0047,2026-09,North,5,Love the product range
+R0048,2026-07,North,2,"Order arrived four days late, no update"
+R0049,2026-08,North,3,Checkout crashed on my phone
+R0050,2026-07,West,3,Returns process is confusing
+R0051,2026-07,South,5,Love the product range
+R0052,2026-09,North,2,Returns process is confusing
+R0053,2026-07,South,5,"Easy to order, arrived fast"
+R0054,2026-08,South,1,Delivery fee is too high for small orders
+R0055,2026-09,South,4,Love the product range
+R0056,2026-09,West,2,
+R0057,2026-08,West,1,Can't find order history in the app
+R0058,2026-07,North,2,"Order arrived four days late, no update"
+R0059,2026-08,North,2,Delivery window was missed twice
+R0060,2026-07,West,2,Can't find order history in the app
+R0061,2026-08,West,4,"Great quality, will buy again"
+R0062,2026-07,North,4,"Easy to order, arrived fast"
+R0063,2026-08,East,3,Returns process is confusing
+R0064,2026-08,South,2,"Order arrived four days late, no update"
+R0065,2026-07,East,3,Delivery fee is too high for small orders
+R0066,2026-07,East,5,
+R0067,2026-08,South,2,"Order arrived four days late, no update"
+R0068,2026-09,West,5,"Easy to order, arrived fast"
+R0069,2026-09,East,2,Found it cheaper elsewhere
+R0070,2026-09,East,1,Returns process is confusing
+R0071,2026-09,West,2,Tracking link never worked
+R0072,2026-07,North,3,Delivery window was missed twice
+R0073,2026-07,East,2,Returns process is confusing
+R0074,2026-08,North,3,Took over a week to arrive
+R0075,2026-07,North,1,Courier left the box in the rain
+R0076,2026-09,East,2,Still waiting on my refund after 3 weeks
+R0077,2026-09,West,5,Love the product range
+R0078,2026-09,South,4,Love the product range
+R0079,2026-09,South,4,Customer service was really helpful
+R0080,2026-08,East,3,Took over a week to arrive
+R0081,2026-08,North,1,"Order arrived four days late, no update"
+R0082,2026-07,North,3,App is slow to load
+R0083,2026-07,North,2,Courier left the box in the rain
+R0084,2026-07,West,2,Still waiting on my refund after 3 weeks
+R0085,2026-09,East,2,Took over a week to arrive
+R0086,2026-09,West,2,App logs me out every time
+R0087,2026-08,East,5,Love the product range
+R0088,2026-08,North,1,"Order arrived four days late, no update"
+R0089,2026-07,West,3,Tracking link never worked
+R0090,2026-09,East,2,Took over a week to arrive
+R0091,2026-08,North,3,"Order arrived four days late, no update"
+R0092,2026-08,West,3,Found it cheaper elsewhere
+R0093,2026-09,East,1,Returns process is confusing
+R0094,2026-08,South,2,Delivery window was missed twice
+R0095,2026-08,North,2,Return label took ages to come through
+R0096,2026-07,East,2,Delivery window was missed twice
+R0097,2026-07,East,3,Had to call twice to start a return
+R0098,2026-07,South,1,Found it cheaper elsewhere
+R0099,2026-08,South,2,App logs me out every time
+R0100,2026-08,South,3,Can't find order history in the app
+R0101,2026-08,North,2,Courier left the box in the rain
+R0102,2026-09,South,2,Had to call twice to start a return
+R0103,2026-09,East,3,Still waiting on my refund after 3 weeks
+R0104,2026-08,North,2,Took over a week to arrive
+R0105,2026-07,North,3,Courier left the box in the rain
+R0106,2026-09,West,5,"Easy to order, arrived fast"
+R0107,2026-08,South,1,Checkout crashed on my phone
+R0108,2026-07,West,5,
+R0109,2026-07,West,5,"Great quality, will buy again"
+R0110,2026-07,West,3,Prices went up a lot this year
+R0111,2026-07,North,3,Took over a week to arrive
+R0112,2026-09,North,1,Delivery window was missed twice
+R0113,2026-07,West,4,"Great quality, will buy again"
+R0114,2026-08,South,3,Prices went up a lot this year
+R0115,2026-08,East,2,Tracking link never worked
+R0116,2026-09,North,3,Delivery window was missed twice
+R0117,2026-09,North,2,Courier left the box in the rain
+R0118,2026-08,North,3,Courier left the box in the rain
+R0119,2026-08,North,4,Customer service was really helpful
+R0120,2026-07,South,5,"Easy to order, arrived fast"
+R0121,2026-08,West,2,Courier left the box in the rain
+R0122,2026-07,South,1,"Order arrived four days late, no update"
+R0123,2026-08,North,2,Courier left the box in the rain
+R0124,2026-07,North,4,"Easy to order, arrived fast"
+R0125,2026-08,West,4,Love the product range
+R0126,2026-07,West,2,Prices went up a lot this year
+R0127,2026-09,West,1,Tracking link never worked
+R0128,2026-07,East,5,"Great quality, will buy again"
+R0129,2026-09,North,2,
+R0130,2026-09,West,1,Return label took ages to come through
+R0131,2026-08,South,3,Delivery window was missed twice
+R0132,2026-09,North,2,Found it cheaper elsewhere
+R0133,2026-09,East,1,Found it cheaper elsewhere
+R0134,2026-07,North,4,"Great quality, will buy again"
+R0135,2026-08,West,2,Delivery fee is too high for small orders
+R0136,2026-09,North,2,Checkout crashed on my phone
+R0137,2026-08,East,3,Return label took ages to come through
+R0138,2026-09,South,2,Return label took ages to come through
+R0139,2026-07,South,3,App logs me out every time
+R0140,2026-07,North,3,Tracking link never worked
+R0141,2026-09,South,3,Returns process is confusing
+R0142,2026-09,East,2,Can't find order history in the app
+R0143,2026-09,North,2,Tracking link never worked
+R0144,2026-09,South,3,Return label took ages to come through
+R0145,2026-08,North,1,Prices went up a lot this year
+R0146,2026-07,North,2,Prices went up a lot this year
+R0147,2026-08,South,1,Checkout crashed on my phone
+R0148,2026-09,North,3,Took over a week to arrive
+R0149,2026-08,North,2,"Order arrived four days late, no update"
+R0150,2026-08,South,4,Love the product range
+R0151,2026-08,North,1,Took over a week to arrive
+R0152,2026-07,West,3,Return label took ages to come through
+R0153,2026-08,East,3,Had to call twice to start a return
+R0154,2026-09,East,3,Returns process is confusing
+R0155,2026-09,West,2,Still waiting on my refund after 3 weeks
+R0156,2026-08,West,5,Customer service was really helpful
+R0157,2026-07,South,3,Took over a week to arrive
+R0158,2026-09,South,2,Still waiting on my refund after 3 weeks
+R0159,2026-08,West,2,Tracking link never worked
+R0160,2026-09,North,3,Courier left the box in the rain
+R0161,2026-09,South,4,Love the product range
+R0162,2026-07,North,2,Courier left the box in the rain
+R0163,2026-09,North,2,Tracking link never worked
+R0164,2026-07,North,2,App is slow to load
+R0165,2026-08,East,3,Checkout crashed on my phone
+R0166,2026-07,West,5,
+R0167,2026-08,West,2,Found it cheaper elsewhere
+R0168,2026-09,South,3,Still waiting on my refund after 3 weeks
+R0169,2026-09,West,3,Return label took ages to come through
+R0170,2026-07,East,3,"Order arrived four days late, no update"
+R0171,2026-07,South,4,"Great quality, will buy again"
+R0172,2026-07,West,2,Found it cheaper elsewhere
+R0173,2026-09,North,2,Delivery fee is too high for small orders
+R0174,2026-07,East,5,"Easy to order, arrived fast"
+R0175,2026-08,South,3,Found it cheaper elsewhere
+R0176,2026-09,North,2,Returns process is confusing
+R0177,2026-07,South,5,"Great quality, will buy again"
+R0178,2026-09,West,3,Return label took ages to come through
+R0179,2026-08,West,2,App is slow to load
+R0180,2026-07,East,2,App is slow to load
+R0181,2026-09,North,2,Can't find order history in the app
+R0182,2026-09,East,1,Prices went up a lot this year
+R0183,2026-07,North,2,Tracking link never worked
+R0184,2026-07,North,1,App logs me out every time
+R0185,2026-09,East,3,Returns process is confusing
+R0186,2026-07,North,1,Tracking link never worked
+R0187,2026-08,South,2,Delivery window was missed twice
+R0188,2026-08,East,3,Took over a week to arrive
+R0189,2026-07,South,4,"Great quality, will buy again"
+R0190,2026-07,North,1,"Order arrived four days late, no update"
+R0191,2026-08,South,4,Customer service was really helpful
+R0192,2026-09,West,4,"Easy to order, arrived fast"
+R0193,2026-08,West,4,Love the product range
+R0194,2026-07,West,2,Returns process is confusing
+R0195,2026-09,East,2,"Order arrived four days late, no update"
+R0196,2026-08,West,3,Can't find order history in the app
+R0197,2026-09,South,1,Prices went up a lot this year
+R0198,2026-09,South,2,Delivery fee is too high for small orders
+R0199,2026-09,South,3,Had to call twice to start a return
+R0200,2026-08,North,1,Checkout crashed on my phone
+R0201,2026-09,South,3,Still waiting on my refund after 3 weeks
+R0202,2026-08,North,2,Tracking link never worked
+R0203,2026-09,South,1,"Order arrived four days late, no update"
+R0204,2026-09,North,3,"Order arrived four days late, no update"
+R0205,2026-07,West,4,Customer service was really helpful
+R0206,2026-08,North,2,"Order arrived four days late, no update"
+R0207,2026-08,South,5,"Easy to order, arrived fast"
+R0208,2026-09,East,1,Delivery window was missed twice
+R0209,2026-09,West,5,"Great quality, will buy again"
+R0210,2026-09,North,1,Took over a week to arrive
+R0211,2026-07,North,5,
+R0212,2026-07,North,3,Courier left the box in the rain
+R0213,2026-09,West,5,"Easy to order, arrived fast"
+R0214,2026-08,South,2,Tracking link never worked
+R0215,2026-09,North,5,"Great quality, will buy again"
+R0216,2026-09,West,3,Return label took ages to come through
+R0217,2026-09,West,3,Still waiting on my refund after 3 weeks
+R0218,2026-09,North,2,Tracking link never worked
+R0219,2026-09,East,2,Returns process is confusing
+R0220,2026-09,West,2,Tracking link never worked
+R0221,2026-07,South,4,"Easy to order, arrived fast"
+R0222,2026-09,South,2,Return label took ages to come through
+R0223,2026-07,South,5,Customer service was really helpful
+R0224,2026-07,West,5,"Great quality, will buy again"
+R0225,2026-07,South,3,"Order arrived four days late, no update"
+R0226,2026-08,South,5,"Great quality, will buy again"
+R0227,2026-09,West,1,Checkout crashed on my phone
+R0228,2026-09,West,2,Still waiting on my refund after 3 weeks
+R0229,2026-08,West,5,"Easy to order, arrived fast"
+R0230,2026-09,North,3,Tracking link never worked
+R0231,2026-09,West,1,Still waiting on my refund after 3 weeks
+R0232,2026-08,North,3,
+R0233,2026-09,South,2,Can't find order history in the app
+R0234,2026-09,South,3,App logs me out every time
+R0235,2026-09,East,5,Love the product range
+R0236,2026-09,West,4,"Easy to order, arrived fast"
+R0237,2026-07,North,1,Courier left the box in the rain
+R0238,2026-07,East,5,Customer service was really helpful
+R0239,2026-09,South,3,Still waiting on my refund after 3 weeks
+R0240,2026-09,North,3,Tracking link never worked

@@ -1,0 +1,1 @@
+What were total sales (units x unit_price) by region in January 2026, and which rep sold the most by value? Also: why did sales go up in the second week?

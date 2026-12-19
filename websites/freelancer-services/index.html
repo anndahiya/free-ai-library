@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  START HERE. Three things, about 10 minutes:
+  1. Change the values in the CONFIG block just below. Every word on the page comes from it.
+  2. Edit the first four HEAD FACTS lines to match. Search engines and link previews read them
+     without running any script, so they are written out here as plain text.
+  3. When the page is online, use Find and Replace to change YOUR-SITE-ADDRESS to your real
+     address, and save a 1200 x 630 picture as share.png next to this file.
+-->
+<!-- HEAD FACTS: title under 60 characters, description under 160. Keep them true. -->
+<title>Harper &amp; Lane | Order processes fixed in two weeks</title>
+<meta name="description" content="Harper &amp; Lane (example business) fixes messy order and admin processes for small teams in two weeks. Fixed prices, plain words.">
+<meta property="og:title" content="Harper &amp; Lane | Order processes fixed in two weeks">
+<meta property="og:description" content="Harper &amp; Lane (example business) fixes messy order and admin processes for small teams in two weeks. Fixed prices, plain words.">
+<meta property="og:url" content="https://YOUR-SITE-ADDRESS/">
+<meta property="og:image" content="https://YOUR-SITE-ADDRESS/share.png">
+<!-- end of HEAD FACTS -->
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f766e'/%3E%3Ctext x='32' y='44' font-size='28' font-weight='700' text-anchor='middle' font-family='system-ui,sans-serif' fill='%23ffffff'%3EHL%3C/text%3E%3C/svg%3E">
+<script id="config">
+/* =====================================================================
+   CONFIG: everything on the page comes from this one block.
+   - Change the words between the "quotes". Keep the quotes and commas.
+   - Leave a value empty ("" or []) and that part of the page disappears.
+     Nothing fake is shown to fill a gap.
+   - Harper & Lane and Sam Harper are made up. Replace every value.
+   ===================================================================== */
+var CONFIG = {
+
+  /* 1. THE OFFER */
+  name: "Harper & Lane",                          // your business name, or your own name
+  owner: "Sam Harper",                            // the person clients will talk to. "" hides it
+  kicker: "Operations help for small teams",      // the small line above the headline: what you are, for whom
+  headline: "Your order process, fixed in *two weeks*.",   // who you help + the result + how fast. *stars* highlight the words
+  intro: "I map how work really flows through your shop, studio or clinic, cut the slow parts and set up tools your team will actually use. Fixed prices, plain words.",
+  location: "Leeds, UK. Working with clients anywhere by video call.",   // "" hides it
+
+  /* 2. HOW PEOPLE REACH YOU */
+  email: "hello@example.com",                     // the address you really read
+  bookingUrl: "",                                 // a Calendly or Cal.com link. With one, the main button opens it. Without, it jumps to the form
+  mainButtonText: "Book a free 20-minute call",   // the same words appear on every main button
+  formEndpoint: "",                               // your form address, for example "https://formspree.io/f/abcdwxyz". "" = the form opens the visitor's email app instead
+  replyTime: "I reply within one working day.",   // only promise what you do. "" hides it
+  links: [
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/example" }
+  ],
+
+  /* 3. ONE REAL RESULT, with the client's OK. No real result yet? Set title to "" and the page shows your steps there instead */
+  proof: {
+    title: "A bakery's order process (made-up example)",
+    rows: [
+      { label: "Admin time per week", before: "14 h", after: "4 h" },
+      { label: "Missed orders per month", before: "9", after: "0" }
+    ],
+    big: "10 hours",
+    bigLabel: "back every week, from one two-week project"
+  },
+
+  /* 4. WHAT YOU DO. icon can be: compass, tools, chart, pen, code, camera, chat, calendar, spark */
+  servicesHeading: "Three ways I can help",
+  services: [
+    { icon: "compass", title: "Process clean-up", text: "I map how work really flows, find the slow parts and write down a simpler way." },
+    { icon: "tools", title: "Tool set-up", text: "I choose and set up the right tools, from booking to invoices, and train your team." },
+    { icon: "chart", title: "90-day plan", text: "A one-page plan with weekly actions and three numbers to watch." }
+  ],
+
+  /* 5. PRICES. Real ones. No public prices? Use [] and say "Projects start at ..." in pricingNote, or leave both empty */
+  pricingHeading: "Simple, fixed prices",
+  tiers: [
+    { name: "Starter", price: "$450", per: "", blurb: "One focused 90-minute session", includes: ["Short questionnaire first", "90-minute video call", "Written action list within 2 days"], featured: false },
+    { name: "Project", price: "$1,800", per: "", blurb: "Two weeks, one problem solved", includes: ["Everything in Starter", "Process map and new checklist", "Tool set-up and team training", "Two follow-up calls"], featured: true },
+    { name: "Retainer", price: "$900", per: "per month", blurb: "Ongoing help, cancel any time", includes: ["Four hours a month", "Email replies within 1 day", "Monthly review call"], featured: false }
+  ],
+  pricingNote: "Prices in US dollars (examples). Not included: software subscriptions you choose to buy. Payment: half to start, half at handover.",
+
+  /* 6. REAL CLIENT QUOTES, with name and their OK. None yet? Use [] */
+  quotes: [
+    { text: "We stopped losing orders in the first week. I finally take Sundays off.", name: "Example Client", role: "bakery owner (made-up quote)" }
+  ],
+
+  /* 7. HOW IT WORKS: the steps from hello to done */
+  steps: [
+    { title: "Free call", text: "We talk for 20 minutes. No pressure, no pitch deck." },
+    { title: "Clear quote", text: "You get a fixed price and dates in writing." },
+    { title: "The work", text: "Weekly check-ins. You always know what happens next." },
+    { title: "Handover", text: "Your team can run it without me." }
+  ],
+
+  /* 8. QUESTIONS PEOPLE ASK BEFORE THEY BOOK. [] hides the section */
+  faq: [
+    { q: "Who do you work with?", a: "Teams of 1 to 30 people: shops, studios, clinics and agencies." },
+    { q: "How fast can we start?", a: "Usually within two weeks of the free call." },
+    { q: "What do you need from me?", a: "About two hours of your time in week one, and access to the tools you already use." },
+    { q: "What if I am not happy?", a: "Tell me in the first week and I refund the project fee in full." }
+  ],
+
+  /* 9. LOOK AND SEARCH */
+  accent: "#0f766e",                              // one colour for buttons and highlights. The page keeps the text readable for you
+  contactHeading: "Tell me what is slowing you down",
+  siteUrl: "https://YOUR-SITE-ADDRESS",           // your real address once the page is online
+  seoTitle: "Harper & Lane | Order processes fixed in two weeks",   // under 60 characters
+  seoDescription: "Harper & Lane (example business) fixes messy order and admin processes for small teams in two weeks. Fixed prices, plain words.",   // under 160
+  credit: true                                    // false removes the small "Template by Chai & AI" line
+};
+/* ===== end of CONFIG ===== */
+</script>
+<style>
+:root{--bg:#f6f3ee;--card:#ffffff;--ink:#14233b;--mute:#4d5a6e;--line:#ddd6ca;--navy:#101c30;--accent:#0f766e;--on-accent:#ffffff;--accent-ink:#0f766e;--accent-ink-alt:#5eead4;
+--serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17.5px/1.62 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure,blockquote,dl,dd{margin:0;padding:0}ul,ol{list-style:none}img{max-width:100%;display:block}a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent-ink);outline-offset:3px;border-radius:6px}
+.dark :focus-visible{outline-color:#fff}
+.skip{position:absolute;left:12px;top:-80px;background:var(--ink);color:#fff;padding:12px 18px;border-radius:10px;font-weight:700;z-index:99}.skip:focus{top:12px}
+.wrap{width:min(1140px,100% - 48px);margin-inline:auto}
+.top{position:sticky;top:0;z-index:20;background:rgba(246,243,238,.96);border-bottom:1px solid var(--line)}
+@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top{background:rgba(246,243,238,.82);-webkit-backdrop-filter:saturate(1.3) blur(14px);backdrop-filter:saturate(1.3) blur(14px)}}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:72px}
+.logo{font:600 23px/1.1 var(--serif);letter-spacing:-.01em;text-decoration:none;margin-right:auto}
+.nav{display:flex;gap:2px}
+.nav a{display:block;padding:11px 14px;border-radius:10px;text-decoration:none;font-size:15.5px;font-weight:500;color:var(--mute)}
+.nav a:hover{color:var(--ink);background:#ece7de}
+.menu{display:none;background:none;border:1px solid #b9b1a3;color:var(--ink);border-radius:12px;width:46px;height:46px;cursor:pointer;padding:0}.menu svg{display:block;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 24px;border-radius:12px;border:1.5px solid var(--accent);background:var(--accent);color:var(--on-accent);font:650 16.5px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(20,35,59,.55)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.dark .btn.ghost{color:#fff;border-color:#8693a8}
+.btn.small{min-height:44px;padding:9px 18px;font-size:15.5px}
+.btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.arr{flex:none;transition:transform .18s ease}a:hover>.arr{transform:translateX(3px)}
+.k{font:700 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
+.dark .k{color:var(--accent-ink-alt)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,76px);align-items:center;padding-block:clamp(44px,8vw,104px)}
+.hero.solo{grid-template-columns:minmax(0,1fr)}
+h1{font:500 clamp(40px,6.2vw,76px)/1.04 var(--serif);letter-spacing:-.022em;text-wrap:balance}
+h1 em,h2 em{font-style:italic;color:var(--accent-ink)}
+.lead{font-size:clamp(17.5px,1.55vw,20px);color:var(--mute);margin-top:22px;max-width:54ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.where{display:flex;gap:10px;align-items:flex-start;margin-top:26px;color:var(--mute);font-size:15.5px}.where svg{flex:none;margin-top:4px;color:var(--accent-ink)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,32px);box-shadow:0 30px 60px -30px rgba(20,35,59,.28),0 2px 0 rgba(20,35,59,.03)}
+.panel h2{font:700 13px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:20px}
+.ba{display:grid;gap:18px}
+.ba .lab{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:15.5px;margin-bottom:8px}
+.ba .lab span:last-child{white-space:nowrap}.ba .lab s{color:var(--mute);font-weight:400}
+.ba .bar{height:10px;border-radius:99px;background:#e8e2d7;overflow:hidden}.ba .bar i{display:block;height:100%;border-radius:99px;background:var(--accent)}
+.bigno{font:500 clamp(44px,5vw,64px)/1 var(--serif);letter-spacing:-.02em;margin-top:26px}
+.panel .sm{color:var(--mute);margin-top:6px;font-size:16px}
+.mini li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding:13px 0;border-top:1px solid var(--line)}.mini li:first-child{border-top:0;padding-top:0}
+.mini b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:15px}
+.mini strong{display:block}.mini span{color:var(--mute);font-size:15.5px}
+section{padding-block:clamp(56px,8vw,100px)}
+section.alt{background:var(--card);border-block:1px solid var(--line)}
+section.dark{background:var(--navy);color:#fff}
+h2.t{font:500 clamp(32px,4.4vw,52px)/1.08 var(--serif);letter-spacing:-.018em;text-wrap:balance;max-width:20ch}
+.sub{color:var(--mute);margin-top:14px;max-width:56ch}.dark .sub{color:#c3ccda}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:clamp(28px,4vw,44px)}
+.s{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px}
+.s .ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--accent);color:var(--on-accent);margin-bottom:20px}
+.s h3{font:600 23px/1.2 var(--serif);margin-bottom:8px}.s p{color:var(--mute)}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin-top:clamp(28px,4vw,44px);align-items:stretch}
+.p{display:flex;flex-direction:column;background:#182840;border:1px solid #2c3d58;border-radius:22px;padding:28px}
+.p.hot{background:#fff;color:var(--ink);border-color:#fff;position:relative}
+.p .tag{position:absolute;top:-13px;left:26px;background:var(--accent);color:var(--on-accent);font:700 12.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
+.p h3{font:600 15px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#c3ccda}.p.hot h3{color:var(--mute)}
+.amt{font:500 clamp(40px,4.4vw,54px)/1.05 var(--serif);letter-spacing:-.02em;margin-top:12px}.amt small{font:400 16px/1 var(--sans);letter-spacing:0;color:#c3ccda;margin-left:6px}.p.hot .amt small{color:var(--mute)}
+.p .blurb{color:#c3ccda;margin-top:6px}.p.hot .blurb{color:var(--mute)}
+.p ul{margin:22px 0 26px;display:grid;gap:11px}
+.p li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:10px;font-size:16.5px}
+.p li svg{margin-top:5px;color:var(--accent-ink-alt)}.p.hot li svg{color:var(--accent-ink)}
+.p .btn{margin-top:auto;width:100%}
+.fine{font-size:14.5px;color:var(--mute);margin-top:22px;max-width:70ch}.dark .fine{color:#c3ccda}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:clamp(28px,4vw,44px)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.q blockquote{font:500 clamp(21px,2.3vw,27px)/1.35 var(--serif);letter-spacing:-.005em}
+.q blockquote::before{content:"\201C";display:block;font:500 64px/.6 var(--serif);color:var(--accent-ink);margin-bottom:10px}
+.q figcaption{margin-top:16px;color:var(--mute);font-size:15.5px}.q figcaption b{color:var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:clamp(28px,4vw,44px);counter-reset:st}
+.st{position:relative;padding-top:22px;border-top:2px solid var(--ink);counter-increment:st}
+.st::before{content:"0" counter(st);display:block;font:700 13px/1 var(--sans);letter-spacing:.14em;color:var(--accent-ink);margin-bottom:12px}
+.st h3{font:600 22px/1.2 var(--serif);margin-bottom:6px}.st p{color:var(--mute);font-size:16.5px}
+.faq{display:grid;gap:12px;margin-top:clamp(24px,3.4vw,36px);max-width:840px}
+details{background:var(--bg);border:1px solid var(--line);border-radius:16px}
+summary{cursor:pointer;font-weight:650;font-size:18px;padding:19px 56px 19px 22px;list-style:none;position:relative;min-height:60px;border-radius:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:24px;top:26px;width:10px;height:10px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);transition:transform .2s ease}
+details[open] summary::after{transform:rotate(225deg);top:30px}
+details p{padding:0 22px 20px;color:var(--mute)}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,76px);align-items:start}
+.contact.solo{grid-template-columns:minmax(0,1fr)}
+.contact .mail{display:inline-block;font:500 clamp(21px,2.4vw,27px)/1.3 var(--serif);text-decoration-color:var(--accent);text-underline-offset:7px;text-decoration-thickness:2px;margin-top:22px;word-break:break-word}
+.contact .note{color:var(--mute);margin-top:12px}
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,32px);display:grid;gap:16px;box-shadow:0 30px 60px -34px rgba(20,35,59,.3)}
+label{display:block;font-size:15px;font-weight:650;margin-bottom:7px}label span{font-weight:400;color:var(--mute)}
+input,select,textarea{width:100%;font:400 16.5px/1.4 var(--sans);color:var(--ink);background:#fff;border:1.5px solid #7d8696;border-radius:12px;padding:13px 14px;min-height:52px}
+textarea{min-height:130px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent-ink);outline-offset:1px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+form .btn{width:100%}
+form .fine{margin-top:0}
+.status{border-radius:12px;padding:12px 14px;font-size:15.5px;border:1.5px solid var(--accent-ink);background:#eef7f5}
+.status.bad{border-color:#b42318;background:#fdecea}.status.bad strong{color:#8f1d13}
+footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+footer ul{display:flex;flex-wrap:wrap;gap:6px 20px}footer a{text-underline-offset:4px;display:inline-block;padding-block:6px}footer a:hover{color:var(--ink)}
+.nojs{max-width:640px;margin:80px auto;padding:0 24px}
+.pre{opacity:0;transform:translateY(16px)}.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+@media(max-width:880px){
+.hero,.contact{grid-template-columns:minmax(0,1fr)}
+.menu{display:block}
+.nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px}
+.nav.open{display:flex}.nav a{padding:14px 10px;font-size:17px;color:var(--ink)}
+.top .btn{display:none}
+}
+@media(max-width:480px){.wrap{width:min(1140px,100% - 36px)}.cta .btn{width:100%}.logo{font-size:21px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.top,form,footer,.cta,.menu{display:none!important}section.dark{background:#fff;color:#000}.p{background:#fff;color:#000;border-color:#999}.p h3,.p .blurb,.amt small,.dark .sub,.dark .fine{color:#333}.pre{opacity:1;transform:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<noscript><p class="nojs">This page needs JavaScript switched on to show its content.</p></noscript>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" id="logo"></a>
+  <nav class="nav" id="nav" data-nav aria-label="Main"></nav>
+  <a class="btn small" id="top-cta" hidden></a>
+  <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div></header>
+<main id="main">
+  <div class="wrap hero" id="top">
+    <div>
+      <p class="k" id="kicker" hidden></p>
+      <h1 id="headline"></h1>
+      <p class="lead" id="intro" hidden></p>
+      <div class="cta" id="hero-cta"></div>
+      <p class="where" id="where" hidden></p>
+    </div>
+    <aside class="panel" id="panel" hidden></aside>
+  </div>
+  <section class="alt" id="services" hidden><div class="wrap"><p class="k">What I do</p><h2 class="t" id="services-heading"></h2><div class="grid3" id="service-list"></div></div></section>
+  <section class="dark" id="pricing" hidden><div class="wrap"><p class="k">Pricing</p><h2 class="t" id="pricing-heading"></h2><div class="price" id="tier-list" hidden></div><p class="fine" id="pricing-note" hidden></p></div></section>
+  <section id="quotes" hidden><div class="wrap"><p class="k">Kind words</p><h2 class="t">What clients say</h2><div class="quotes" id="quote-list"></div></div></section>
+  <section class="alt" id="process" hidden><div class="wrap"><p class="k">How it works</p><h2 class="t">From hello to done</h2><ol class="steps" id="step-list"></ol></div></section>
+  <section id="faq" hidden><div class="wrap"><p class="k">Questions</p><h2 class="t">Good to know</h2><div class="faq" id="faq-list"></div></div></section>
+  <section class="alt" id="contact" hidden><div class="wrap contact" id="contact-grid">
+    <div>
+      <p class="k">Contact</p>
+      <h2 class="t" id="contact-heading"></h2>
+      <a class="mail" id="mail" hidden></a>
+      <p class="note" id="reply" hidden></p>
+      <div class="cta" id="contact-cta"></div>
+    </div>
+    <form id="form" hidden>
+      <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div id="f-service-row" hidden><label for="f-service">What do you need?</label><select id="f-service" name="service"></select></div>
+      <div><label for="f-msg">Tell me a little <span>(a few lines is plenty)</span></label><textarea id="f-msg" name="message" required></textarea></div>
+      <button class="btn" type="submit">Send message</button>
+      <p class="status" data-status role="status" aria-live="polite" hidden></p>
+      <p class="fine" id="form-fine"></p>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <p>&copy; <span data-year></span> <span id="foot-name"></span></p>
+  <ul id="foot-links"></ul>
+  <p id="credit" hidden>Template by <a href="https://chaiandai.substack.com" target="_blank" rel="noopener">Chai &amp; AI</a></p>
+</div></footer>
+<script>
+/* ===== ENGINE: reads CONFIG and builds the page. You do not need to edit below this line. ===== */
+(function () {
+  "use strict";
+  var doc = document, root = doc.documentElement;
+  if (!window.CONFIG) {   /* a typo in CONFIG stops the whole block loading: say so instead of showing a blank page */
+    doc.body.insertAdjacentHTML("afterbegin", '<p role="alert" style="margin:0;padding:18px 24px;background:#fff3cd;color:#3b2f00;font:600 17px/1.5 system-ui,sans-serif">The CONFIG block has a typo, so the page cannot be filled in. Look for a missing comma between lines, a missing quote mark, or a quote mark inside your text (write \\" instead).</p>');
+  }
+  var C = window.CONFIG || {};
+
+  /* ---------- small helpers ---------- */
+  function str(v) { return v == null ? "" : String(v).trim(); }
+  function has(v) { return Array.isArray(v) ? v.length > 0 : str(v) !== ""; }
+  function list(v) { return Array.isArray(v) ? v.filter(function (x) { return x != null && x !== ""; }) : []; }
+  function esc(s) {
+    return str(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  /* *stars* around a word make it stand out */
+  function rich(s) { return esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  /* only safe link types get through; anything else becomes no link at all */
+  function link(u) {
+    u = str(u);
+    if (!u || u.indexOf("YOUR-SITE-" + "ADDRESS") > -1) return "";   /* still the placeholder */
+    if (/^[a-z][a-z0-9+.\-]*:/i.test(u) && !/^(https?:|mailto:|tel:)/i.test(u)) return "";
+    return u;
+  }
+  function ext(u) { return /^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : ""; }
+  function $(s, el) { return (el || doc).querySelector(s); }
+  function $$(s, el) { return Array.prototype.slice.call((el || doc).querySelectorAll(s)); }
+  function fill(sel, html) { var el = $(sel); if (el) { el.innerHTML = html; el.hidden = !html; } return el; }
+  function show(sel, on) { var el = $(sel); if (el) el.hidden = !on; return el; }
+  function initials(name) {
+    var p = str(name).split(/\s+/).filter(Boolean);
+    return ((p[0] || "").charAt(0) + (p.length > 1 ? p[p.length - 1].charAt(0) : "")).toUpperCase();
+  }
+  function arrow() { return '<svg class="arr" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'; }
+
+  /* ---------- colour: keep any accent colour readable ---------- */
+  function rgb(hex) {
+    var m = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(str(hex)); if (!m) return null;
+    var h = m[1]; if (h.length === 3) h = h.replace(/./g, "$&$&");
+    return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)];
+  }
+  function lum(c) {
+    var a = c.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+    return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+  }
+  function ratio(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
+  function hex(c) { return "#" + c.map(function (v) { return ("0" + Math.round(v).toString(16)).slice(-2); }).join(""); }
+  function readable(fg, bg, want) {           /* nudge fg away from bg until the contrast passes */
+    var to = lum(bg) > 0.4 ? [0, 0, 0] : [255, 255, 255], c = fg.slice(), i = 0;
+    while (ratio(c, bg) < want && i++ < 40) c = c.map(function (v, k) { return v + (to[k] - v) * 0.08; });
+    return c;
+  }
+  function theme(pageBg, altBg, keep) {
+    var a = rgb(C.accent); if (!a) return;
+    if (!keep) a = readable(a, rgb(pageBg), 3);   /* an accent too close to the page colour is nudged until buttons stand out */
+    var s = root.style;
+    s.setProperty("--accent", hex(a));
+    s.setProperty("--on-accent", ratio(a, [0, 0, 0]) >= ratio(a, [255, 255, 255]) ? "#0b0c0f" : "#ffffff");
+    s.setProperty("--accent-ink", hex(readable(a, rgb(pageBg), 4.6)));
+    if (altBg) s.setProperty("--accent-ink-alt", hex(readable(a, rgb(altBg), 4.6)));
+    var ic = $('link[rel="icon"]');
+    if (ic) ic.href = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="' + hex(a) + '"/><text x="32" y="44" font-size="' + (initials(C.name).length > 1 ? 28 : 36) + '" font-weight="700" text-anchor="middle" font-family="system-ui,sans-serif" fill="' + (ratio(a, [0, 0, 0]) >= ratio(a, [255, 255, 255]) ? "#0b0c0f" : "#ffffff") + '">' + esc(initials(C.name)) + "</text></svg>");
+  }
+
+  /* ---------- search and share facts ---------- */
+  function head(ld) {
+    if (has(C.seoTitle)) doc.title = str(C.seoTitle);
+    var d = $('meta[name="description"]'); if (d && has(C.seoDescription)) d.content = str(C.seoDescription);
+    var site = link(C.siteUrl);
+    if (site) { var l = doc.createElement("link"); l.rel = "canonical"; l.href = site.replace(/\/?$/, "/"); doc.head.appendChild(l); }
+    [].concat(ld || []).forEach(function (one, i) {
+      if (!one) return;
+      if (site && i === 0) one.url = site.replace(/\/?$/, "/");
+      var sc = doc.createElement("script"); sc.type = "application/ld+json";
+      sc.textContent = JSON.stringify(one, function (k, v) { return v === "" || v == null || (Array.isArray(v) && !v.length) ? undefined : v; });
+      doc.head.appendChild(sc);
+    });
+  }
+
+  /* ---------- menu, year, gentle reveal ---------- */
+  function chrome() {
+    var btn = $("[data-menu]"), nav = $("[data-nav]");
+    if (btn && nav) {
+      var set = function (open) { btn.setAttribute("aria-expanded", open ? "true" : "false"); nav.classList.toggle("open", open); };
+      btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
+      nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+      doc.addEventListener("keydown", function (e) { if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { set(false); btn.focus(); } });
+    }
+    $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!calm && "IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -8% 0px" });
+      $$("[data-reveal]").forEach(function (el) { if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add("pre"); io.observe(el); } });
+    }
+  }
+
+  /* ---------- forms: send to your form address, or fall back to the visitor's email app ---------- */
+  function wireForm(form, o) {
+    var status = $("[data-status]", form), btn = $('button[type="submit"]', form);
+    function say(kind, title, text) {
+      status.className = "status " + kind; status.hidden = false;
+      status.innerHTML = "<strong>" + esc(title) + "</strong> " + esc(text);
+    }
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var trap = $('[name="_gotcha"]', form); if (trap && trap.value) return;
+      var data = new FormData(form), endpoint = link(o.endpoint), mail = str(o.email);
+      if (!endpoint) {
+        var lines = [];
+        data.forEach(function (v, k) { if (k !== "_gotcha" && str(v)) lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + v); });
+        window.location.href = "mailto:" + mail + "?subject=" + encodeURIComponent(o.subject || "Hello") + "&body=" + encodeURIComponent(lines.join("\n"));
+        say("ok", o.mailTitle || "One more step.", "Your email app should have opened with the message ready. Press send there. Nothing opened? Write to " + mail + ".");
+        return;
+      }
+      var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending…"; status.hidden = true;
+      fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error("not sent"); form.reset(); form.classList.add("sent"); if (o.onOk) o.onOk(); else say("ok", o.okTitle || "Sent.", o.okText || "Thank you. I will reply soon."); })
+        .catch(function () { say("bad", "That did not go through.", mail ? "Please try again, or write to " + mail + "." : "Please try again in a minute."); })
+        .then(function () { btn.disabled = false; btn.textContent = label; });
+    });
+  }
+
+  window.KIT = { C: C, str: str, has: has, list: list, esc: esc, rich: rich, link: link, ext: ext, $: $, $$: $$, fill: fill, show: show, initials: initials, arrow: arrow, theme: theme, head: head, chrome: chrome, wireForm: wireForm };
+})();
+(function () {
+  "use strict";
+  var K = window.KIT, C = K.C, esc = K.esc, has = K.has, list = K.list, link = K.link, fill = K.fill, show = K.show, $ = K.$;
+  K.theme("#f6f3ee", "#101c30");
+
+  var ICON = {
+    compass: '<circle cx="12" cy="12" r="9"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/>',
+    tools: '<path d="M14.500 6.500a4 4 0 0 0 5 5L11 20a2.100 2.100 0 0 1-3-3z"/><path d="M5 5l4 4"/>',
+    chart: '<path d="M4 20V4M4 20h16"/><path d="M8 15l4-4 3 3 5-6"/>',
+    pen: '<path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/>',
+    code: '<path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.500 5l-3 14"/>',
+    camera: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.500"/>',
+    chat: '<path d="M4 5h16v11H9l-5 4z"/>',
+    calendar: '<path d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/>',
+    spark: '<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>'
+  };
+  function icon(n) { return '<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICON[n] || ICON.spark) + "</svg>"; }
+  var tick = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.500l3.200 3.200L13 5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  var mail = K.str(C.email), book = link(C.bookingUrl), endpoint = link(C.formEndpoint), formOn = !!(endpoint || mail);
+  var mainText = esc(C.mainButtonText || (book ? "Book a call" : "Get in touch"));
+  var mainHref = book || (formOn ? "#contact" : "");
+  function mainBtn(cls) { return mainHref ? '<a class="btn ' + (cls || "") + '" href="' + esc(mainHref) + '"' + K.ext(mainHref) + ">" + mainText + "</a>" : ""; }
+
+  $("#logo").innerHTML = esc(C.name);
+  $("#foot-name").textContent = K.str(C.name);
+  if (mainHref) $("#top-cta").outerHTML = mainBtn("small").replace("<a ", '<a id="top-cta" ');
+  fill("#kicker", esc(C.kicker));
+  $("#headline").innerHTML = K.rich(C.headline || C.name);
+  fill("#intro", esc(C.intro));
+  var tiers = list(C.tiers).filter(function (t) { return t && has(t.name) && has(t.price); });
+  fill("#hero-cta", mainBtn() + (tiers.length ? '<a class="btn ghost" href="#pricing">See prices</a>' : ""));
+  fill("#where", has(C.location) ? '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 14.500s4.500-4.100 4.500-7.700a4.500 4.500 0 0 0-9 0c0 3.600 4.500 7.700 4.500 7.700z" fill="none" stroke="currentColor" stroke-width="1.600"/><circle cx="8" cy="6.800" r="1.600" fill="currentColor"/></svg><span>' + esc(C.location) + "</span>" : "");
+
+  /* hero panel: a real result if there is one, otherwise the steps */
+  var steps = list(C.steps).filter(function (s) { return s && has(s.title); });
+  var pr = C.proof || {}, rows = list(pr.rows).filter(function (r) { return r && has(r.label) && has(r.after); });
+  if (has(pr.title) && (rows.length || has(pr.big))) {
+    fill("#panel", "<h2>" + esc(pr.title) + '</h2><div class="ba">' + rows.map(function (r) {
+      var b = parseFloat(String(r.before).replace(/[^0-9.]/g, "")), a = parseFloat(String(r.after).replace(/[^0-9.]/g, ""));
+      var w = b > 0 && a >= 0 ? Math.max(4, Math.min(100, Math.round(a / b * 100))) : 100;
+      return '<div><div class="lab"><span>' + esc(r.label) + "</span><span>" + (has(r.before) ? "<s>" + esc(r.before) + '</s> <span aria-hidden="true">→</span><span class="sr"> now </span> ' : "") + esc(r.after) + '</span></div><div class="bar" aria-hidden="true"><i style="width:' + w + '%"></i></div></div>';
+    }).join("") + "</div>" + (has(pr.big) ? '<p class="bigno">' + esc(pr.big) + "</p>" : "") + (has(pr.bigLabel) ? '<p class="sm">' + esc(pr.bigLabel) + "</p>" : ""));
+  } else if (steps.length) {
+    fill("#panel", '<h2>How we start</h2><ol class="mini">' + steps.slice(0, 4).map(function (s, i) { return "<li><b>" + (i + 1) + "</b><div><strong>" + esc(s.title) + "</strong><span>" + esc(s.text) + "</span></div></li>"; }).join("") + "</ol>");
+  } else $("#top").classList.add("solo");
+
+  var services = list(C.services).filter(function (s) { return s && has(s.title); });
+  if (services.length) {
+    $("#services-heading").textContent = K.str(C.servicesHeading || "How I can help");
+    $("#service-list").innerHTML = services.map(function (s) { return '<div class="s" data-reveal><div class="ic">' + icon(s.icon) + "</div><h3>" + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></div>"; }).join("");
+    show("#services", true);
+  }
+
+  if (tiers.length || has(C.pricingNote)) {
+    $("#pricing-heading").textContent = K.str(C.pricingHeading || "Prices");
+    if (tiers.length) {
+      $("#tier-list").innerHTML = tiers.map(function (t) {
+        var inc = list(t.includes).map(function (x) { return "<li>" + tick + "<span>" + esc(x) + "</span></li>"; }).join("");
+        var go = formOn ? '<a class="btn ' + (t.featured ? "" : "ghost") + '" href="#contact" data-pick="' + esc(t.name) + '">Ask about ' + esc(t.name) + "</a>" : mainBtn(t.featured ? "" : "ghost");
+        return '<div class="p' + (t.featured ? " hot" : "") + '" data-reveal>' + (t.featured ? '<span class="tag">Most chosen</span>' : "") + "<h3>" + esc(t.name) + '</h3><p class="amt">' + esc(t.price) + (has(t.per) ? "<small>" + esc(t.per) + "</small>" : "") + "</p>" + (has(t.blurb) ? '<p class="blurb">' + esc(t.blurb) + "</p>" : "") + (inc ? "<ul>" + inc + "</ul>" : "") + go + "</div>";
+      }).join("");
+      show("#tier-list", true);
+    }
+    fill("#pricing-note", esc(C.pricingNote));
+    show("#pricing", true);
+  }
+
+  var quotes = list(C.quotes).filter(function (q) { return q && has(q.text) && has(q.name); });
+  if (quotes.length) {
+    $("#quote-list").innerHTML = quotes.map(function (q) { return '<figure class="q" data-reveal><blockquote><p>' + esc(q.text) + "</p></blockquote><figcaption><b>" + esc(q.name) + "</b>" + (has(q.role) ? ", " + esc(q.role) : "") + "</figcaption></figure>"; }).join("");
+    show("#quotes", true);
+  }
+
+  if (steps.length) {
+    $("#step-list").innerHTML = steps.map(function (s) { return '<li class="st" data-reveal><h3>' + esc(s.title) + "</h3><p>" + esc(s.text) + "</p></li>"; }).join("");
+    show("#process", true);
+  }
+
+  var faq = list(C.faq).filter(function (f) { return f && has(f.q) && has(f.a); });
+  if (faq.length) {
+    $("#faq-list").innerHTML = faq.map(function (f) { return "<details><summary>" + esc(f.q) + "</summary><p>" + esc(f.a) + "</p></details>"; }).join("");
+    show("#faq", true);
+  }
+
+  if (mail || book || formOn) {
+    $("#contact-heading").textContent = K.str(C.contactHeading || "Get in touch");
+    if (mail) { var m = $("#mail"); m.href = "mailto:" + mail; m.textContent = mail; m.hidden = false; }
+    fill("#reply", esc([C.replyTime, has(C.owner) ? "You will hear from " + K.str(C.owner) + "." : ""].filter(has).join(" ")));
+    fill("#contact-cta", book ? mainBtn(formOn ? "ghost" : "") : "");
+    if (formOn) {
+      var opts = ["Not sure yet"].concat(services.map(function (s) { return K.str(s.title); }), tiers.map(function (t) { return K.str(t.name); }));
+      if (opts.length > 1) { $("#f-service").innerHTML = opts.map(function (o) { return "<option>" + esc(o) + "</option>"; }).join(""); show("#f-service-row", true); }
+      K.$$("[data-pick]").forEach(function (a) { a.addEventListener("click", function () { $("#f-service").value = a.getAttribute("data-pick"); }); });
+      $("#form-fine").textContent = endpoint ? "Your details are only used to reply to you." : "Sending opens your email app with the message ready to go.";
+      show("#form", true);
+      K.wireForm($("#form"), { endpoint: endpoint, email: mail, subject: "Enquiry for " + K.str(C.name), okTitle: "Sent.", okText: "Thank you. " + K.str(C.replyTime) });
+    } else $("#contact-grid").classList.add("solo");
+    show("#contact", true);
+  }
+
+  $("#nav").innerHTML = [["#services", "Services"], ["#pricing", "Pricing"], ["#process", "How it works"], ["#faq", "FAQ"], ["#contact", "Contact"]].filter(function (n) { var s = $(n[0]); return s && !s.hidden; })
+    .map(function (n) { return '<a href="' + n[0] + '">' + n[1] + "</a>"; }).join("");
+  var links = list(C.links).filter(function (l) { return l && has(l.label) && link(l.url); });
+  fill("#foot-links", links.map(function (l) { return '<li><a href="' + esc(link(l.url)) + '"' + K.ext(link(l.url)) + ">" + esc(l.label) + "</a></li>"; }).join(""));
+  show("#credit", C.credit !== false);
+
+  K.head([{ "@context": "https://schema.org", "@type": "ProfessionalService", name: K.str(C.name), description: K.str(C.seoDescription || C.intro), email: mail,
+    founder: has(C.owner) ? { "@type": "Person", name: K.str(C.owner) } : "", areaServed: K.str(C.location),
+    sameAs: links.map(function (l) { return link(l.url); }),
+    makesOffer: tiers.map(function (t) { return { "@type": "Offer", name: K.str(t.name), description: K.str(t.blurb), price: K.str(t.price) + (has(t.per) ? " " + K.str(t.per) : "") }; }) },
+    faq.length ? { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(function (f) { return { "@type": "Question", name: K.str(f.q), acceptedAnswer: { "@type": "Answer", text: K.str(f.a) } }; }) } : null]);
+  K.chrome();
+})();
+</script>
+</body>
+</html>

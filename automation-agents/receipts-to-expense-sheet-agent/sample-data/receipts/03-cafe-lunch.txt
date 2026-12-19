@@ -1,0 +1,16 @@
+From: Cafe Verde <receipts@cafeverde-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Your Cafe Verde receipt
+Date: Wed, 5 Mar 2025 13:48:00 +0000
+
+Cafe Verde - 12 Market Street
+Order #5521, 5 Mar 2025, 13:31
+
+2x Soup of the day        $14.00
+1x Chicken sandwich       $12.50
+2x Iced tea                $6.00
+Subtotal                  $32.50
+Tax                        $2.60
+Tip                        $3.30
+TOTAL CHARGED             $38.40
+Mastercard ending 8812

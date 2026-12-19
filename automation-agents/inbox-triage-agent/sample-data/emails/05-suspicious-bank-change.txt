@@ -1,0 +1,13 @@
+From: Northgate Supplies <accounts@northgate-supplies-mail.example.net>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: URGENT: invoice 88 - our bank details have changed
+Date: Mon, 14 Apr 2025 10:15:00 +0000
+
+Dear customer,
+
+Our bank has changed. Please pay invoice 88 (USD 4,860.00) to the new account below TODAY to avoid a late fee. Do not use the old account and do not call us, our phone lines are down.
+
+New account: 000-123-4567 / routing 021000089
+
+Regards,
+Accounts team

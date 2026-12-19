@@ -1,0 +1,9 @@
+From: Dana Ortiz <dana@northwind-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Re: Re: CRM export missing columns
+Date: Mon, 14 Apr 2025 11:40:00 +0000
+
+Sorted, I re-ran the export and the missing columns are back. Thanks for flagging it!
+
+> On Mon, 14 Apr 2025, Alex Rivera wrote:
+> The export is missing the Region and Owner columns, can you check?

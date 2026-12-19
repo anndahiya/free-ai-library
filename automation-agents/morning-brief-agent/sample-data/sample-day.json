@@ -1,0 +1,91 @@
+{
+ "note": "A made-up Tuesday used by Test mode. Times are local, 24-hour. Task due dates are days from today (-3 = three days ago).",
+ "events": [
+  {
+   "title": "Sam on leave",
+   "allDay": true
+  },
+  {
+   "title": "Team standup",
+   "start": "09:00",
+   "end": "09:15",
+   "location": "Zoom",
+   "attendees": 6
+  },
+  {
+   "title": "1:1 with Priya",
+   "start": "09:30",
+   "end": "10:15",
+   "location": "Room 4",
+   "attendees": 2
+  },
+  {
+   "title": "Q2 planning review",
+   "start": "10:00",
+   "end": "11:00",
+   "location": "Boardroom",
+   "attendees": 9
+  },
+  {
+   "title": "Vendor demo (optional)",
+   "start": "11:00",
+   "end": "11:30",
+   "location": "Zoom",
+   "attendees": 4,
+   "rsvp": "needsAction"
+  },
+  {
+   "title": "Lunch with Marcus (BrightPath)",
+   "start": "12:30",
+   "end": "13:30",
+   "location": "Cafe Verde",
+   "attendees": 2
+  },
+  {
+   "title": "Dentist",
+   "start": "16:30",
+   "end": "17:15",
+   "location": "",
+   "attendees": 1
+  }
+ ],
+ "emails": [
+  {
+   "from": "Priya Shah",
+   "subject": "Board deck - numbers by Thursday noon",
+   "snippet": "Can you send me the Q1 pipeline numbers and the two-line regional summary by Thursday 12:00?"
+  },
+  {
+   "from": "Marcus Lee",
+   "subject": "Today's lunch - still 12:30?",
+   "snippet": "Quick check that 12:30 still works, I may be 10 minutes late."
+  },
+  {
+   "from": "Cloudbox Billing",
+   "subject": "Your card expires next month",
+   "snippet": "Update your payment method before 30 April to avoid interruption."
+  }
+ ],
+ "tasks": [
+  {
+   "title": "Send Q1 pipeline numbers to Priya",
+   "due": "+2",
+   "notes": "Needs the CRM export first"
+  },
+  {
+   "title": "Renew passport",
+   "due": "-3",
+   "notes": ""
+  },
+  {
+   "title": "Book flights for the May offsite",
+   "due": "0",
+   "notes": ""
+  },
+  {
+   "title": "Read the vendor contract",
+   "due": "",
+   "notes": "No rush"
+  }
+ ]
+}

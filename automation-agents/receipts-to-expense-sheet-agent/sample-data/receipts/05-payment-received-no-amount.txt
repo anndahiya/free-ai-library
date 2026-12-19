@@ -1,0 +1,10 @@
+From: PrintPro Services <noreply@printpro-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Payment received - thank you
+Date: Mon, 10 Mar 2025 11:00:00 +0000
+
+Hi Alex,
+
+We have received your payment for order PP-3390. Your order will ship within 3 working days. Log in to your account to view the invoice.
+
+PrintPro Services

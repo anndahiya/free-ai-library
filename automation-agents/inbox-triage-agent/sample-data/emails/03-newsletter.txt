@@ -1,0 +1,11 @@
+From: The Weekly Digest <news@weeklydigest-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: This week: 7 productivity tools you'll love
+Date: Mon, 14 Apr 2025 06:00:00 +0000
+
+Top stories this week:
+1. A new calendar app everyone is talking about
+2. Why standing desks are back
+3. Ten shortcuts for your spreadsheet
+
+You are receiving this because you subscribed. Unsubscribe: https://weeklydigest-example.com/unsub

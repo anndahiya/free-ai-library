@@ -1,0 +1,15 @@
+From: Riverside Hotel Bookings <reservations@riversidehotel-example.co.uk>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Booking confirmation and payment - Riverside Hotel, Manchester
+Date: Fri, 7 Mar 2025 16:20:00 +0000
+
+Thank you for your stay with us.
+
+Guest: Alex Rivera
+Check-in 3 Mar 2025, check-out 5 Mar 2025 (2 nights)
+Room rate: £95.00 x 2 = £190.00
+VAT 20% included: £35.75
+Breakfast: £24.50
+Total paid: £214.50
+Payment method: Visa ending 4242
+Booking ref: RH-77120

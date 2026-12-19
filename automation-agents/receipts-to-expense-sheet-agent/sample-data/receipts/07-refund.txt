@@ -1,0 +1,8 @@
+From: OfficeMart <orders@officemart-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Your refund has been processed - order OM-88213
+Date: Thu, 13 Mar 2025 10:30:00 +0000
+
+Hello Alex,
+
+We have refunded $59.99 USD to your Visa ending 4242 for the returned item (ergonomic keyboard) from order OM-88213. It may take 3 to 5 days to appear on your statement.

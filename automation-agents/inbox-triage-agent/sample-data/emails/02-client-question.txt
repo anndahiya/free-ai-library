@@ -1,0 +1,12 @@
+From: Marcus Lee <marcus@brightpath-example.org>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Question about the onboarding timeline
+Date: Mon, 14 Apr 2025 09:40:00 +0000
+
+Hello Alex,
+
+Thanks for the call last week. Could you confirm whether the onboarding can start on 5 May, or whether we should plan for the following week? Our team needs to book training rooms.
+
+Best regards,
+Marcus Lee
+Operations, BrightPath

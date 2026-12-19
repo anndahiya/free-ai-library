@@ -1,0 +1,10 @@
+INVITE (fictional)
+Title: Contract sign-off, Northwind Supplies renewal
+When: Friday 10:00 to 11:00 (invite shows no time zone)
+Attendees: Priya Nair (Director, Northwind), Dan Okoye (Procurement, Northwind), me (Lena, account manager)
+Description: Final sign-off of the 12-month renewal.
+
+DOCS
+1) Email from Dan Okoye (Northwind): "Quick heads up. Priya left us in November. The new director, Alan Reyes, starts Monday and reviews every contract over 20k. I'm not sure he has seen the renewal yet. Also, we still have not had a reply about the late deliveries in October."
+2) My internal notes (do not share): "Renewal is 36k for 12 months. Our floor is 32k. Discount limit 8 percent. Seats on the contract: 120. Finance sheet shows 74 seats active."
+3) Sales note to self: "Pitch: upgrade them to the Plus plan, they use almost all 120 seats."

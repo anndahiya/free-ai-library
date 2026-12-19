@@ -1,0 +1,8 @@
+From: OfficeMart <deals@officemart-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: 50% off all printer paper - this weekend only
+Date: Tue, 11 Mar 2025 07:00:00 +0000
+
+Stock up and save! 50% off all printer paper until Sunday. Use code PAPER50 at checkout.
+
+Unsubscribe anytime.

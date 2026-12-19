@@ -1,0 +1,8 @@
+From: Lucía Fernández <lucia.fernandez@solmar-example.es>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Propuesta de taller para junio
+Date: Mon, 14 Apr 2025 12:45:00 +0000
+
+[This email has no plain-text part. The HTML part is below.]
+
+<html><head><style>p{font-family:Arial}</style></head><body><p>Hola Alex:</p><p>Gracias por la reuni&oacute;n del jueves. &iquest;Podr&iacute;as enviarme el temario del taller y decirme cu&aacute;ntas personas pueden asistir como m&aacute;ximo?</p><p>Nos gustar&iacute;a cerrarlo antes de <b>finales de mes</b>.</p><p>Un saludo,<br>Luc&iacute;a Fern&aacute;ndez<br>Solmar Formaci&oacute;n</p></body></html>

@@ -1,0 +1,10 @@
+Date,Task,Type,Tool,"Minutes without AI (my estimate, written before)",Minutes with AI (incl. checking),Quality (1-5),Notes
+2026-12-07,Reply to supplier quote email,Email,Claude,20,6,4,"EXAMPLE - made up, delete"
+2026-12-08,Summarise 12-page report,Summarising,ChatGPT,45,15,3,"EXAMPLE - made up, delete"
+2026-12-10,Plan team away day,Planning,Gemini,60,35,3,"EXAMPLE - made up, delete"
+2026-12-11,Turn call notes into action list,Meeting notes,Claude,25,8,4,"EXAMPLE - made up, delete"
+2026-12-14,Clean up customer spreadsheet,Spreadsheets and data,Claude,40,50,2,"EXAMPLE - made up, delete"
+2026-12-15,Write newsletter intro,Writing,ChatGPT,30,12,5,"EXAMPLE - made up, delete"
+2026-12-16,Compare three suppliers,Research,Gemini,50,30,3,"EXAMPLE - made up, delete"
+2026-12-17,Reply to complaint email,Email,Claude,15,5,4,"EXAMPLE - made up, delete"
+2026-12-17,Draft job advert,Writing,ChatGPT,35,20,2,"EXAMPLE - made up, delete"

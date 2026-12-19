@@ -1,0 +1,28 @@
+JOB POST (fictional)
+Company: Harbor Light Books (example company)
+Role: Customer Operations Coordinator
+Location: Remote (UK)
+We are a small online bookshop. You will keep orders moving, answer customer emails, and tidy our spreadsheets. We want someone who:
+- Has 2+ years of customer service experience
+- Is confident in Excel or Google Sheets (lookups, pivot tables)
+- Writes clear, friendly emails
+- Has used a helpdesk tool such as Zendesk or Freshdesk
+- Can manage several tasks and deadlines
+- Experience with Shopify is a plus
+- Basic SQL is a plus
+
+MY CV (fictional)
+Name: Jordan Reyes
+Email: jordan@example.com
+EXPERIENCE
+Customer Support Agent, Brightside Mobile (example company), 2022 to 2024
+- Answered about 60 customer emails and chats a day
+- Used Freshdesk to track tickets
+- Built a shared spreadsheet of common replies that the team of 8 used
+Receptionist, Oakfield Clinic (example), 2020 to 2022
+- Booked appointments and managed the front-desk calendar
+- Handled complaints calmly in person and by phone
+EDUCATION
+BA English, Example University, 2019
+SKILLS
+Google Sheets (filters, formulas), Freshdesk, typing 70 wpm

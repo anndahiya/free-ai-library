@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  START HERE. Three things, about 10 minutes:
+  1. Change the values in the CONFIG block just below. Every word on the page comes from it.
+  2. Edit the first four HEAD FACTS lines to match. Search engines and link previews read them
+     without running any script, so they are written out here as plain text.
+  3. When the page is online, use Find and Replace to change YOUR-SITE-ADDRESS to your real
+     address, and save a 1200 x 630 picture as share.png next to this file.
+-->
+<!-- HEAD FACTS: title under 60 characters, description under 160. Keep them true. -->
+<title>Maya Okafor | Product designer in Lisbon</title>
+<meta name="description" content="Maya Okafor (example person) is a product designer in Lisbon. Four case studies with results, her resume and how to hire her.">
+<meta property="og:title" content="Maya Okafor | Product designer in Lisbon">
+<meta property="og:description" content="Maya Okafor (example person) is a product designer in Lisbon. Four case studies with results, her resume and how to hire her.">
+<meta property="og:url" content="https://YOUR-SITE-ADDRESS/">
+<meta property="og:image" content="https://YOUR-SITE-ADDRESS/share.png">
+<!-- end of HEAD FACTS -->
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23d4ff3f'/%3E%3Ctext x='32' y='44' font-size='28' font-weight='700' text-anchor='middle' font-family='system-ui,sans-serif' fill='%230b0c0f'%3EMO%3C/text%3E%3C/svg%3E">
+<script id="config">
+/* =====================================================================
+   CONFIG: everything on the page comes from this one block.
+   - Change the words between the "quotes". Keep the quotes and commas.
+   - Leave a value empty ("" or []) and that part of the page disappears.
+     Nothing fake is shown to fill a gap.
+   - Maya Okafor is a made-up person. Replace every value.
+   ===================================================================== */
+var CONFIG = {
+
+  /* 1. WHO YOU ARE */
+  name: "Maya Okafor",
+  role: "Product designer",                       // the job you want to be hired for
+  location: "Lisbon, Portugal",                   // "" hides it
+  availability: "Open to full-time roles from March",   // the small line above the headline. "" hides it
+  headline: "I design sign-up flows that *more people finish*.",   // put *stars* around the words to highlight
+  intro: "Seven years designing mobile and web products for small teams. I like clear screens, honest words and shipping on time.",
+  photo: "",                                      // for example "me.jpg" (save it next to index.html). "" shows your initials instead
+  photoAlt: "",                                   // describe the photo in a few words, for people who cannot see it
+
+  /* 2. HOW PEOPLE REACH YOU */
+  email: "hello@example.com",                     // the address you really read
+  mainButton: "email",                            // "email", "call" (needs bookingUrl) or "resume" (needs resumeFile)
+  bookingUrl: "",                                 // a Calendly or Cal.com link. "" hides the booking button
+  resumeFile: "",                                 // for example "resume.pdf" (save it next to index.html). "" hides the download button
+  formEndpoint: "",                               // your form address, for example "https://formspree.io/f/abcdwxyz". "" = the form opens the visitor's email app instead
+  replyTime: "I reply within two working days.",  // only promise what you do. "" hides it
+  links: [                                        // shown in the footer and contact section. Delete lines you do not have
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/example" },
+    { label: "GitHub", url: "https://github.com/example" }
+  ],
+
+  /* 3. NUMBERS YOU CAN BACK UP IN AN INTERVIEW (fewer than two = the strip is hidden) */
+  stats: [
+    { value: "7 yrs", label: "designing products" },
+    { value: "24", label: "apps launched" },
+    { value: "38%", label: "fewer sign-up steps, on average" }
+  ],
+
+  /* 4. YOUR WORK: two to four projects, best first. Any line can be "" */
+  work: [
+    { title: "Fernlight, a plant care app", year: "2025", role: "Lead designer",
+      problem: "Half of new users left during a seven-screen sign-up.",
+      did: "Ran 12 user interviews, cut the flow to three screens and moved the account step to the end.",
+      result: "Weekly active users went up by a third in two months.",
+      tags: ["Mobile", "Research"], url: "https://example.com/fernlight", image: "" },
+    { title: "Tilly, a shared household budget", year: "2023", role: "Product designer",
+      problem: "Couples could not tell what was left to spend without opening three screens.",
+      did: "Redesigned the dashboard around one number: what is left this month.",
+      result: "Support tickets about balances fell by half.",
+      tags: ["Web", "Dashboard"], url: "https://example.com/tilly", image: "" },
+    { title: "Copperpot, a recipe planner", year: "2020", role: "Designer",
+      problem: "Five people were designing with five sets of buttons.",
+      did: "Built the first design system in six weeks, with the engineers.",
+      result: "",
+      tags: ["Design system"], url: "", image: "" },
+    { title: "Northbound, a bike route tool", year: "2019", role: "Designer",
+      problem: "Maps were unreadable on a phone in sunlight.",
+      did: "Tested four colour schemes outdoors and shipped a high-contrast map style.",
+      result: "Won a small city transport award.",
+      tags: ["Maps", "Mobile"], url: "https://example.com/northbound", image: "" }
+  ],
+
+  /* 5. A REAL QUOTE, WITH THE PERSON'S OK. No quote yet? Leave text empty and it is hidden */
+  quote: { text: "Maya asks the question everyone else is too polite to ask, and the product is better for it.",
+           name: "Example Person", role: "Head of Product, Fernlight (made up)" },
+
+  /* 6. RESUME: most recent first, real dates */
+  experience: [
+    { dates: "2023 to now", title: "Senior Designer", place: "Fernlight", text: "Lead design for the main app. Run user interviews every month." },
+    { dates: "2020 to 2023", title: "Product Designer", place: "Tilly", text: "Owned the web dashboard and onboarding. Worked closely with two engineers." },
+    { dates: "2018 to 2020", title: "Junior Designer", place: "Copperpot", text: "Designed emails, landing pages and the first mobile app." }
+  ],
+  skills: ["Figma", "User interviews", "Prototyping", "Design systems", "Plain writing", "Workshops"],   // strongest first
+  education: [
+    { dates: "2014 to 2018", title: "BA Visual Communication", place: "University of Nowhere (made up)" }
+  ],
+
+  /* 7. LOOK AND SEARCH */
+  accent: "#d4ff3f",                              // one colour for buttons and highlights. The page keeps the text readable for you
+  contactHeading: "Let's make something good.",
+  siteUrl: "https://YOUR-SITE-ADDRESS",           // your real address once the page is online, for example "https://yourname.netlify.app"
+  seoTitle: "Maya Okafor | Product designer in Lisbon",              // under 60 characters
+  seoDescription: "Maya Okafor (example person) is a product designer in Lisbon. Four case studies with results, her resume and how to hire her.",   // under 160
+  credit: true                                    // false removes the small "Template by Chai & AI" line
+};
+/* ===== end of CONFIG ===== */
+</script>
+<style>
+:root{--bg:#0c0d10;--panel:#14161c;--panel2:#1a1d25;--line:#272a34;--text:#eff1f6;--mute:#a9aebd;--accent:#d4ff3f;--on-accent:#0b0c0f;--accent-ink:#d4ff3f;
+--serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0;padding:0}ul,ol{list-style:none}
+img{max-width:100%;display:block}a{color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--accent-ink);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:12px;top:-80px;background:#fff;color:#000;padding:12px 18px;border-radius:10px;font-weight:700;z-index:99}.skip:focus{top:12px}
+.wrap{width:min(1160px,100% - 48px);margin-inline:auto}
+.label{font:500 12.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.label b{color:var(--accent-ink);font-weight:500;margin-right:10px}
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(12,13,16,.94);border-bottom:1px solid var(--line)}
+@supports((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.top{background:rgba(12,13,16,.78);-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:650;text-decoration:none;letter-spacing:-.01em;margin-right:auto}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--accent);color:var(--on-accent);font:700 13px/1 var(--sans);font-style:normal;letter-spacing:.02em}
+.nav{display:flex;gap:4px}
+.nav a{display:block;padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--mute);font-size:15px}
+.nav a:hover{color:var(--text);background:var(--panel2)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:12px;width:46px;height:46px;cursor:pointer;padding:0}
+.menu svg{display:block;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 24px;border-radius:999px;border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);font:650 16px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px -10px var(--accent)}
+.btn.ghost{background:transparent;color:var(--text);border-color:#3a3e4b}
+.btn.ghost:hover{background:var(--panel2);box-shadow:none}
+.btn.small{min-height:44px;padding:10px 18px;font-size:15px}
+.btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.arr{flex:none;transition:transform .18s ease}a:hover>.arr{transform:translateX(3px)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center;padding-block:clamp(48px,9vw,112px) clamp(48px,7vw,88px)}
+.hero.solo{grid-template-columns:minmax(0,1fr)}.hero.solo h1{max-width:16ch}
+.avail{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:14.5px;color:var(--text)}
+.avail::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--accent)}70%,100%{box-shadow:0 0 0 9px transparent}}
+h1{font:400 clamp(42px,7.4vw,98px)/1 var(--serif);letter-spacing:-.022em;margin:22px 0 24px;text-wrap:balance}
+h1 em,h2 em{font-style:italic;color:var(--accent-ink)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:54ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;color:var(--mute);font-size:15px}
+.meta a{text-underline-offset:4px;text-decoration-color:#4b5060}.meta a:hover{color:var(--text)}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line);background-color:#161922;background-image:radial-gradient(120% 80% at 80% 0%,rgba(212,255,63,.22),transparent 60%),linear-gradient(160deg,#1d2130,#0f1116)}
+@supports(background:color-mix(in srgb,red 10%,transparent)){.portrait{background-image:radial-gradient(120% 80% at 80% 0%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 60%),linear-gradient(160deg,#1d2130,#0f1116)}}
+.portrait::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.45;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mono{position:absolute;inset:0;display:grid;place-items:center;font:italic 400 clamp(96px,15vw,190px)/1 var(--serif);color:transparent;-webkit-text-stroke:1.5px var(--accent);letter-spacing:-.04em}
+.badge{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;background:#0e1014;border:1px solid var(--line);font-size:14.5px;color:var(--text)}
+.badge svg{flex:none;color:var(--accent-ink)}
+/* sections */
+section{padding-block:clamp(56px,8vw,104px);border-top:1px solid var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:clamp(28px,4vw,48px)}
+h2{font:400 clamp(34px,5vw,60px)/1.04 var(--serif);letter-spacing:-.018em;margin-top:12px;text-wrap:balance}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.stat{background:var(--panel);padding:28px 28px 26px}
+.stat b{display:block;font:400 clamp(44px,5vw,62px)/1 var(--serif);color:var(--accent-ink);letter-spacing:-.02em;margin-bottom:8px}
+.stat span{color:var(--mute);font-size:15.5px}
+#stats{padding-block:0 clamp(56px,7vw,88px);border-top:0}
+/* work */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-4px);border-color:#3d4252}
+.cover{position:relative;aspect-ratio:16/9;overflow:hidden;background-color:#1b1e28}
+.cover img{width:100%;height:100%;object-fit:cover}
+.cover.g0{background-image:radial-gradient(90% 120% at 0% 0%,#5b4bff,transparent 60%),radial-gradient(80% 100% at 100% 100%,#ff6aa8,transparent 60%),linear-gradient(#23263a,#23263a)}
+.cover.g1{background-image:radial-gradient(90% 120% at 100% 0%,#00a383,transparent 60%),radial-gradient(80% 100% at 0% 100%,#8aa800,transparent 60%),linear-gradient(#1c2a2a,#1c2a2a)}
+.cover.g2{background-image:radial-gradient(90% 120% at 0% 100%,#e0662b,transparent 60%),radial-gradient(80% 100% at 100% 0%,#c9304e,transparent 60%),linear-gradient(#2c2023,#2c2023)}
+.cover.g3{background-image:radial-gradient(90% 120% at 100% 100%,#1b8fd0,transparent 60%),radial-gradient(80% 100% at 0% 0%,#5a2fc4,transparent 60%),linear-gradient(#1d2238,#1d2238)}
+.cover .no{position:absolute;left:20px;top:18px;font:500 12.5px/1 var(--mono);letter-spacing:.14em;color:#fff;background:rgba(8,9,12,.55);padding:7px 10px;border-radius:8px}
+.cover .big{position:absolute;right:.12em;bottom:-.2em;font:italic 400 clamp(150px,22vw,250px)/1 var(--serif);color:rgba(255,255,255,.16);letter-spacing:-.05em;user-select:none}
+.card .body{display:flex;flex-direction:column;gap:14px;padding:24px 26px 26px;flex:1}
+.card h3{font:600 22px/1.25 var(--sans);letter-spacing:-.015em}
+.card h3 a{text-decoration:none}.card h3 .arr{display:inline-block;vertical-align:-2px;margin-left:8px}
+.card h3 a:hover{text-decoration:underline;text-underline-offset:5px}
+.card h3 .arr{color:var(--accent-ink)}
+.card .sub{font:500 12.5px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:-6px}
+.pdr{display:grid;gap:10px}
+.pdr div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;font-size:15.5px;color:var(--mute)}
+.pdr dt{font:500 11.5px/1.9 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.pdr dd{margin:0}.pdr .res dd{color:var(--text)}.pdr .res dt{color:var(--accent-ink)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.tags li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13.5px;color:var(--mute)}
+/* quote */
+.quote{max-width:900px}
+.quote blockquote{font:italic 400 clamp(26px,3.6vw,42px)/1.25 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+.quote blockquote::before{content:"\201C";display:block;font:400 90px/.7 var(--serif);color:var(--accent-ink);margin-bottom:6px;font-style:normal}
+.quote figcaption{margin-top:22px;color:var(--mute);font-size:16px}.quote figcaption b{color:var(--text);font-weight:600}
+/* resume */
+.resume{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
+.resume h3.k{font:500 12.5px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:22px}
+.time li{position:relative;padding:0 0 28px 28px;border-left:1px solid var(--line)}
+.time li:last-child{padding-bottom:0}
+.time li::before{content:"";position:absolute;left:-6px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.time small{display:block;font:500 12.5px/1.4 var(--mono);letter-spacing:.08em;color:var(--mute);margin-bottom:4px}
+.time h4{margin:0;font:600 19px/1.3 var(--sans);letter-spacing:-.01em}.time h4 span{color:var(--mute);font-weight:400}
+.time p{color:var(--mute);margin-top:6px;font-size:16px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.skills li{background:var(--panel);border:1px solid var(--line);padding:9px 16px;border-radius:12px;font-size:15.5px}
+.dl{margin-top:32px}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.contact.solo{grid-template-columns:minmax(0,1fr)}
+.contact h2{font-size:clamp(40px,6.4vw,84px);margin-bottom:24px}
+.bigmail{display:inline-block;font:400 clamp(22px,2.6vw,30px)/1.3 var(--serif);text-decoration-color:var(--accent);text-underline-offset:8px;text-decoration-thickness:2px;word-break:break-word}
+.contact .note{color:var(--mute);margin-top:14px}
+.contact .cta{margin-top:26px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,3vw,32px);display:grid;gap:16px}
+label{display:block;font-size:14.5px;font-weight:600;margin-bottom:7px}
+label span{font-weight:400;color:var(--mute)}
+input,textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--text);background:#0e1014;border:1px solid #474c5c;border-radius:12px;padding:13px 14px}
+textarea{min-height:128px;resize:vertical}
+input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent-ink);outline-offset:1px;border-color:transparent}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+form .btn{width:100%}
+.fine{font-size:13.5px;color:var(--mute)}
+.status{border-radius:12px;padding:12px 14px;font-size:15px;border:1px solid var(--line);background:#0e1014}
+.status.ok{border-color:var(--accent-ink)}.status.bad{border-color:#ff8f8f}.status.bad strong{color:#ffb3b3}
+footer{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between}
+footer ul{display:flex;flex-wrap:wrap;gap:6px 20px}footer a{text-underline-offset:4px}footer a:hover{color:var(--text)}
+.nojs{max-width:640px;margin:80px auto;padding:0 24px;font-size:18px}
+.pre{opacity:0;transform:translateY(16px)}.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+@media(max-width:860px){
+.hero,.resume,.contact{grid-template-columns:minmax(0,1fr)}
+.work{grid-template-columns:minmax(0,1fr)}
+.portrait{max-width:380px;aspect-ratio:5/4;width:100%}
+.menu{display:block}
+.nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 16px}
+.nav.open{display:flex}.nav a{padding:14px 10px;font-size:17px;color:var(--text)}
+.top .btn{display:none}
+}
+@media(max-width:480px){.wrap{width:min(1160px,100% - 36px)}.cta .btn{width:100%}.pdr div{grid-template-columns:minmax(0,1fr);gap:0}.card .body{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{:root{--bg:#fff;--panel:#fff;--panel2:#fff;--line:#bbb;--text:#000;--mute:#333;--accent-ink:#000}body{font-size:11pt}.top,.cta,.portrait,form,footer,.skip,.cover,.menu{display:none!important}section{padding-block:18px;break-inside:avoid}.hero{padding-block:0 12px;grid-template-columns:1fr}h1{font-size:30pt}h2{font-size:18pt}.work,.resume,.contact{grid-template-columns:1fr 1fr;gap:16px}.card{break-inside:avoid}.pre{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<noscript><p class="nojs">This page needs JavaScript switched on to show its content.</p></noscript>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" id="logo"></a>
+  <nav class="nav" id="nav" data-nav aria-label="Main"></nav>
+  <a class="btn small" id="top-cta" hidden></a>
+  <button class="menu" type="button" data-menu aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div></header>
+<main id="main">
+  <div class="wrap hero" id="top">
+    <div>
+      <p class="avail" id="avail" hidden></p>
+      <h1 id="headline"></h1>
+      <p class="lead" id="intro" hidden></p>
+      <div class="cta" id="hero-cta"></div>
+      <p class="meta" id="meta" hidden></p>
+    </div>
+    <div class="portrait" id="portrait" hidden></div>
+  </div>
+  <section id="stats" aria-label="Key numbers" hidden><div class="wrap"><div class="stats" id="stats-list" data-reveal></div></div></section>
+  <section id="work" hidden><div class="wrap">
+    <div class="sec-head"><div><p class="label"><b>01</b>Selected work</p><h2>Problems I have solved</h2></div></div>
+    <div class="work" id="work-list"></div>
+  </div></section>
+  <section id="quote" aria-label="What people say" hidden><div class="wrap"><figure class="quote" id="quote-box" data-reveal></figure></div></section>
+  <section id="resume" hidden><div class="wrap">
+    <div class="sec-head"><div><p class="label"><b>02</b>Resume</p><h2>Where I have worked</h2></div></div>
+    <div class="resume">
+      <div id="exp-col" hidden><h3 class="k">Experience</h3><ol class="time" id="exp-list"></ol></div>
+      <div>
+        <div id="skill-col" hidden><h3 class="k">Skills</h3><ul class="skills" id="skill-list"></ul></div>
+        <div id="edu-col" hidden><h3 class="k">Education</h3><ol class="time" id="edu-list"></ol></div>
+        <p class="dl" id="resume-dl" hidden></p>
+      </div>
+    </div>
+  </div></section>
+  <section id="contact" hidden><div class="wrap contact" id="contact-grid">
+    <div>
+      <p class="label"><b>03</b>Contact</p>
+      <h2 id="contact-heading"></h2>
+      <a class="bigmail" id="bigmail" hidden></a>
+      <p class="note" id="reply" hidden></p>
+      <div class="cta" id="contact-cta"></div>
+    </div>
+    <form id="form" hidden>
+      <div class="hp" aria-hidden="true"><label for="f-hp">Leave this empty</label><input id="f-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="f-msg">What is the role or project?</label><textarea id="f-msg" name="message" required></textarea></div>
+      <button class="btn" type="submit">Send message</button>
+      <p class="status" data-status role="status" aria-live="polite" hidden></p>
+      <p class="fine" id="form-fine"></p>
+    </form>
+  </div></section>
+</main>
+<footer><div class="wrap">
+  <p>&copy; <span data-year></span> <span id="foot-name"></span></p>
+  <ul id="foot-links"></ul>
+  <p id="credit" hidden>Template by <a href="https://chaiandai.substack.com" target="_blank" rel="noopener">Chai &amp; AI</a></p>
+</div></footer>
+<script>
+/* ===== ENGINE: reads CONFIG and builds the page. You do not need to edit below this line. ===== */
+(function () {
+  "use strict";
+  var doc = document, root = doc.documentElement;
+  if (!window.CONFIG) {   /* a typo in CONFIG stops the whole block loading: say so instead of showing a blank page */
+    doc.body.insertAdjacentHTML("afterbegin", '<p role="alert" style="margin:0;padding:18px 24px;background:#fff3cd;color:#3b2f00;font:600 17px/1.5 system-ui,sans-serif">The CONFIG block has a typo, so the page cannot be filled in. Look for a missing comma between lines, a missing quote mark, or a quote mark inside your text (write \\" instead).</p>');
+  }
+  var C = window.CONFIG || {};
+
+  /* ---------- small helpers ---------- */
+  function str(v) { return v == null ? "" : String(v).trim(); }
+  function has(v) { return Array.isArray(v) ? v.length > 0 : str(v) !== ""; }
+  function list(v) { return Array.isArray(v) ? v.filter(function (x) { return x != null && x !== ""; }) : []; }
+  function esc(s) {
+    return str(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  /* *stars* around a word make it stand out */
+  function rich(s) { return esc(s).replace(/\*([^*]+)\*/g, "<em>$1</em>"); }
+  /* only safe link types get through; anything else becomes no link at all */
+  function link(u) {
+    u = str(u);
+    if (!u || u.indexOf("YOUR-SITE-" + "ADDRESS") > -1) return "";   /* still the placeholder */
+    if (/^[a-z][a-z0-9+.\-]*:/i.test(u) && !/^(https?:|mailto:|tel:)/i.test(u)) return "";
+    return u;
+  }
+  function ext(u) { return /^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : ""; }
+  function $(s, el) { return (el || doc).querySelector(s); }
+  function $$(s, el) { return Array.prototype.slice.call((el || doc).querySelectorAll(s)); }
+  function fill(sel, html) { var el = $(sel); if (el) { el.innerHTML = html; el.hidden = !html; } return el; }
+  function show(sel, on) { var el = $(sel); if (el) el.hidden = !on; return el; }
+  function initials(name) {
+    var p = str(name).split(/\s+/).filter(Boolean);
+    return ((p[0] || "").charAt(0) + (p.length > 1 ? p[p.length - 1].charAt(0) : "")).toUpperCase();
+  }
+  function arrow() { return '<svg class="arr" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'; }
+
+  /* ---------- colour: keep any accent colour readable ---------- */
+  function rgb(hex) {
+    var m = /^#?([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(str(hex)); if (!m) return null;
+    var h = m[1]; if (h.length === 3) h = h.replace(/./g, "$&$&");
+    return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)];
+  }
+  function lum(c) {
+    var a = c.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+    return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+  }
+  function ratio(a, b) { var x = lum(a), y = lum(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
+  function hex(c) { return "#" + c.map(function (v) { return ("0" + Math.round(v).toString(16)).slice(-2); }).join(""); }
+  function readable(fg, bg, want) {           /* nudge fg away from bg until the contrast passes */
+    var to = lum(bg) > 0.4 ? [0, 0, 0] : [255, 255, 255], c = fg.slice(), i = 0;
+    while (ratio(c, bg) < want && i++ < 40) c = c.map(function (v, k) { return v + (to[k] - v) * 0.08; });
+    return c;
+  }
+  function theme(pageBg, altBg, keep) {
+    var a = rgb(C.accent); if (!a) return;
+    if (!keep) a = readable(a, rgb(pageBg), 3);   /* an accent too close to the page colour is nudged until buttons stand out */
+    var s = root.style;
+    s.setProperty("--accent", hex(a));
+    s.setProperty("--on-accent", ratio(a, [0, 0, 0]) >= ratio(a, [255, 255, 255]) ? "#0b0c0f" : "#ffffff");
+    s.setProperty("--accent-ink", hex(readable(a, rgb(pageBg), 4.6)));
+    if (altBg) s.setProperty("--accent-ink-alt", hex(readable(a, rgb(altBg), 4.6)));
+    var ic = $('link[rel="icon"]');
+    if (ic) ic.href = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="' + hex(a) + '"/><text x="32" y="44" font-size="' + (initials(C.name).length > 1 ? 28 : 36) + '" font-weight="700" text-anchor="middle" font-family="system-ui,sans-serif" fill="' + (ratio(a, [0, 0, 0]) >= ratio(a, [255, 255, 255]) ? "#0b0c0f" : "#ffffff") + '">' + esc(initials(C.name)) + "</text></svg>");
+  }
+
+  /* ---------- search and share facts ---------- */
+  function head(ld) {
+    if (has(C.seoTitle)) doc.title = str(C.seoTitle);
+    var d = $('meta[name="description"]'); if (d && has(C.seoDescription)) d.content = str(C.seoDescription);
+    var site = link(C.siteUrl);
+    if (site) { var l = doc.createElement("link"); l.rel = "canonical"; l.href = site.replace(/\/?$/, "/"); doc.head.appendChild(l); }
+    [].concat(ld || []).forEach(function (one, i) {
+      if (!one) return;
+      if (site && i === 0) one.url = site.replace(/\/?$/, "/");
+      var sc = doc.createElement("script"); sc.type = "application/ld+json";
+      sc.textContent = JSON.stringify(one, function (k, v) { return v === "" || v == null || (Array.isArray(v) && !v.length) ? undefined : v; });
+      doc.head.appendChild(sc);
+    });
+  }
+
+  /* ---------- menu, year, gentle reveal ---------- */
+  function chrome() {
+    var btn = $("[data-menu]"), nav = $("[data-nav]");
+    if (btn && nav) {
+      var set = function (open) { btn.setAttribute("aria-expanded", open ? "true" : "false"); nav.classList.toggle("open", open); };
+      btn.addEventListener("click", function () { set(btn.getAttribute("aria-expanded") !== "true"); });
+      nav.addEventListener("click", function (e) { if (e.target.closest("a")) set(false); });
+      doc.addEventListener("keydown", function (e) { if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { set(false); btn.focus(); } });
+    }
+    $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!calm && "IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { rootMargin: "0px 0px -8% 0px" });
+      $$("[data-reveal]").forEach(function (el) { if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add("pre"); io.observe(el); } });
+    }
+  }
+
+  /* ---------- forms: send to your form address, or fall back to the visitor's email app ---------- */
+  function wireForm(form, o) {
+    var status = $("[data-status]", form), btn = $('button[type="submit"]', form);
+    function say(kind, title, text) {
+      status.className = "status " + kind; status.hidden = false;
+      status.innerHTML = "<strong>" + esc(title) + "</strong> " + esc(text);
+    }
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var trap = $('[name="_gotcha"]', form); if (trap && trap.value) return;
+      var data = new FormData(form), endpoint = link(o.endpoint), mail = str(o.email);
+      if (!endpoint) {
+        var lines = [];
+        data.forEach(function (v, k) { if (k !== "_gotcha" && str(v)) lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + v); });
+        window.location.href = "mailto:" + mail + "?subject=" + encodeURIComponent(o.subject || "Hello") + "&body=" + encodeURIComponent(lines.join("\n"));
+        say("ok", o.mailTitle || "One more step.", "Your email app should have opened with the message ready. Press send there. Nothing opened? Write to " + mail + ".");
+        return;
+      }
+      var label = btn.textContent; btn.disabled = true; btn.textContent = "Sending…"; status.hidden = true;
+      fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } })
+        .then(function (r) { if (!r.ok) throw new Error("not sent"); form.reset(); form.classList.add("sent"); if (o.onOk) o.onOk(); else say("ok", o.okTitle || "Sent.", o.okText || "Thank you. I will reply soon."); })
+        .catch(function () { say("bad", "That did not go through.", mail ? "Please try again, or write to " + mail + "." : "Please try again in a minute."); })
+        .then(function () { btn.disabled = false; btn.textContent = label; });
+    });
+  }
+
+  window.KIT = { C: C, str: str, has: has, list: list, esc: esc, rich: rich, link: link, ext: ext, $: $, $$: $$, fill: fill, show: show, initials: initials, arrow: arrow, theme: theme, head: head, chrome: chrome, wireForm: wireForm };
+})();
+(function () {
+  "use strict";
+  var K = window.KIT, C = K.C, esc = K.esc, has = K.has, list = K.list, link = K.link, fill = K.fill, show = K.show, $ = K.$;
+  K.theme("#0c0d10");
+
+  var mail = K.str(C.email), book = link(C.bookingUrl), cv = link(C.resumeFile);
+  var actions = {
+    email: mail ? { text: "Email me", href: "mailto:" + mail, attr: "" } : null,
+    call: book ? { text: "Book a call", href: book, attr: K.ext(book) } : null,
+    resume: cv ? { text: "Download resume", href: cv, attr: " download" } : null
+  };
+  var main = actions[C.mainButton] || actions.email || actions.call || actions.resume;
+  function btn(a, cls) { return a ? '<a class="btn ' + (cls || "") + '" href="' + esc(a.href) + '"' + a.attr + ">" + esc(a.text) + "</a>" : ""; }
+
+  /* top bar and hero */
+  $("#logo").innerHTML = "<i>" + esc(K.initials(C.name)) + "</i>" + esc(C.name);
+  $("#foot-name").textContent = K.str(C.name);
+  if (main) { var t = $("#top-cta"); t.outerHTML = btn(main, "small").replace("<a ", '<a id="top-cta" '); }
+  fill("#avail", esc(C.availability));
+  $("#headline").innerHTML = K.rich(C.headline || C.name);
+  fill("#intro", esc(C.intro));
+  fill("#hero-cta", btn(main) + (list(C.work).length ? '<a class="btn ghost" href="#work">See my work</a>' : ""));
+
+  var links = list(C.links).filter(function (l) { return l && has(l.label) && link(l.url); });
+  var linkHtml = links.map(function (l) { return '<a href="' + esc(link(l.url)) + '"' + K.ext(link(l.url)) + ">" + esc(l.label) + "</a>"; });
+  fill("#meta", (has(C.role) ? ["<span>" + esc(C.role) + "</span>"] : []).concat(linkHtml).join(""));
+  fill("#foot-links", linkHtml.map(function (h) { return "<li>" + h + "</li>"; }).join(""));
+
+  var pin = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 14.5s4.5-4.1 4.5-7.7A4.5 4.5 0 0 0 3.500 6.800c0 3.600 4.500 7.700 4.500 7.700z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="8" cy="6.800" r="1.600" fill="currentColor"/></svg>';
+  var loc = has(C.location) ? '<p class="badge">' + pin + "<span>" + esc(C.location) + "</span></p>" : "";
+  var photo = link(C.photo);
+  if (photo) fill("#portrait", '<img src="' + esc(photo) + '" alt="' + esc(C.photoAlt || "Photo of " + K.str(C.name)) + '" width="800" height="1000">' + loc);
+  else if (has(C.name)) fill("#portrait", '<div class="mono" aria-hidden="true">' + esc(K.initials(C.name)) + "</div>" + loc);
+  else $("#top").classList.add("solo");
+
+  /* numbers: shown only with two or more */
+  var stats = list(C.stats).filter(function (s) { return s && has(s.value) && has(s.label); });
+  if (stats.length >= 2) {
+    $("#stats-list").innerHTML = stats.slice(0, 4).map(function (s) { return '<div class="stat"><b>' + esc(s.value) + "</b><span>" + esc(s.label) + "</span></div>"; }).join("");
+    show("#stats", true);
+  }
+
+  /* work */
+  var work = list(C.work).filter(function (w) { return w && has(w.title); });
+  if (work.length) {
+    $("#work-list").innerHTML = work.map(function (w, i) {
+      var u = link(w.url), img = link(w.image), no = ("0" + (i + 1)).slice(-2);
+      var title = u ? '<a href="' + esc(u) + '"' + K.ext(u) + ">" + esc(w.title) + K.arrow() + "</a>" : esc(w.title);
+      var sub = [w.role, w.year].filter(has).map(esc).join(" · ");
+      var rows = [["Problem", w.problem, ""], ["What I did", w.did, ""], ["Result", w.result, "res"]].filter(function (r) { return has(r[1]); })
+        .map(function (r) { return '<div class="' + r[2] + '"><dt>' + r[0] + "</dt><dd>" + esc(r[1]) + "</dd></div>"; }).join("");
+      var tags = list(w.tags).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("");
+      var cover = img ? '<div class="cover"><img src="' + esc(img) + '" alt="' + esc(w.imageAlt || "Screenshot of " + w.title) + '" loading="lazy" width="1280" height="720"></div>'
+        : '<div class="cover g' + (i % 4) + '" aria-hidden="true"><span class="no">' + no + '</span><span class="big">' + esc(K.str(w.title).charAt(0)) + "</span></div>";
+      return '<article class="card" data-reveal>' + cover + '<div class="body"><h3>' + title + "</h3>" + (sub ? '<p class="sub">' + sub + "</p>" : "") +
+        (rows ? '<dl class="pdr">' + rows + "</dl>" : "") + (tags ? '<ul class="tags" aria-label="Type of work">' + tags + "</ul>" : "") + "</div></article>";
+    }).join("");
+    show("#work", true);
+  }
+
+  /* quote */
+  var q = C.quote || {};
+  if (has(q.text) && has(q.name)) {
+    fill("#quote-box", "<blockquote><p>" + esc(q.text) + "</p></blockquote><figcaption><b>" + esc(q.name) + "</b>" + (has(q.role) ? ", " + esc(q.role) : "") + "</figcaption>");
+    show("#quote", true);
+  }
+
+  /* resume */
+  function timeline(items) {
+    return list(items).filter(function (j) { return j && has(j.title); }).map(function (j) {
+      return "<li>" + (has(j.dates) ? "<small>" + esc(j.dates) + "</small>" : "") + "<h4>" + esc(j.title) + (has(j.place) ? " <span>· " + esc(j.place) + "</span>" : "") + "</h4>" + (has(j.text) ? "<p>" + esc(j.text) + "</p>" : "") + "</li>";
+    }).join("");
+  }
+  var exp = timeline(C.experience), edu = timeline(C.education), skills = list(C.skills).map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+  if (exp) { $("#exp-list").innerHTML = exp; show("#exp-col", true); }
+  if (edu) { $("#edu-list").innerHTML = edu; show("#edu-col", true); }
+  if (skills) { $("#skill-list").innerHTML = skills; show("#skill-col", true); }
+  if (cv) fill("#resume-dl", btn(actions.resume, "ghost"));
+  if (exp || edu || skills) show("#resume", true);
+  if (!exp) { var r = $(".resume"); if (r) r.style.gridTemplateColumns = "minmax(0,1fr)"; }
+
+  /* contact */
+  var endpoint = link(C.formEndpoint), formOn = !!(endpoint || mail);
+  if (mail || book || formOn) {
+    $("#contact-heading").innerHTML = K.rich(C.contactHeading || "Get in touch");
+    if (mail) { var bm = $("#bigmail"); bm.href = "mailto:" + mail; bm.textContent = mail; bm.hidden = false; }
+    fill("#reply", esc(C.replyTime));
+    fill("#contact-cta", [actions.call, actions.resume].filter(function (a) { return a && a !== main; }).map(function (a) { return btn(a, "ghost"); }).join("") || (main && main !== actions.email ? btn(main) : ""));
+    if (formOn) {
+      show("#form", true);
+      $("#form-fine").textContent = endpoint ? "Your details are only used to reply to you." : "Sending opens your email app with the message ready to go.";
+      K.wireForm($("#form"), { endpoint: endpoint, email: mail, subject: "Hello " + K.str(C.name).split(" ")[0] + ", from your website", okTitle: "Sent.", okText: "Thank you. " + K.str(C.replyTime) });
+    } else $("#contact-grid").classList.add("solo");
+    show("#contact", true);
+  }
+
+  /* menu: only sections that exist */
+  $("#nav").innerHTML = [["#work", "Work"], ["#resume", "Resume"], ["#contact", "Contact"]].filter(function (n) { var s = $(n[0]); return s && !s.hidden; })
+    .map(function (n) { return '<a href="' + n[0] + '">' + n[1] + "</a>"; }).join("");
+  show("#credit", C.credit !== false);
+
+  var place = K.str(C.location).split(",");
+  K.head({ "@context": "https://schema.org", "@type": "Person", name: K.str(C.name), jobTitle: K.str(C.role), description: K.str(C.intro), email: mail ? "mailto:" + mail : "",
+    image: /^https?:/.test(photo) ? photo : "", address: has(C.location) ? { "@type": "PostalAddress", addressLocality: K.str(place[0]) } : "",
+    knowsAbout: list(C.skills), sameAs: links.map(function (l) { return link(l.url); }).filter(function (u) { return /^https?:/.test(u); }) });
+  K.chrome();
+})();
+</script>
+</body>
+</html>

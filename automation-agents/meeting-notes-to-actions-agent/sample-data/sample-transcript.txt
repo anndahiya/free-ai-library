@@ -1,0 +1,31 @@
+Meeting: Website relaunch - weekly sync
+Date: Tuesday 8 April 2025
+Attendees: Priya Shah (project lead), Marcus Lee (design), Dana Ortiz (engineering), Sam Okafor (content)
+
+Priya: Okay, let's start. Launch is still planned for the 28th of April. First item, the homepage design. Marcus, where are we?
+
+Marcus: The new homepage is done apart from the pricing section. I'll finish that and send it to everyone by this Friday.
+
+Priya: Great. Dana, the checkout bug?
+
+Dana: I found the cause, it's the old payment plugin. We could patch it or replace it. Patching is quicker but fragile. I think we should replace it.
+
+Priya: Let's replace it. Decision made, we replace the plugin. Dana, can you have the replacement tested by the 18th?
+
+Dana: Yes, the 18th is fine.
+
+Sam: On content, I have the product pages written but the legal text for the returns policy is missing. Someone needs to ask legal.
+
+Priya: I'll ask legal about the returns policy, I'll do that tomorrow.
+
+Sam: Also, maybe we should translate the site into Spanish at some point. Not sure about budget.
+
+Priya: Let's not decide that today. We'll come back to translation after launch.
+
+Marcus: One more thing, the photographer still hasn't sent the team photos.
+
+Priya: Someone should chase that.
+
+Dana: Quick update on hosting. Last week we said we'd move to the bigger plan. Actually, after checking the traffic numbers, we don't need it. Let's stay on the current plan.
+
+Priya: Fine, we stay on the current plan, that replaces last week's decision. Anything else? No? Okay, thanks everyone. Next sync is next Tuesday.

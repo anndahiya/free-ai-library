@@ -1,0 +1,12 @@
+From: Cloudbox Billing <billing@cloudbox-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Your receipt for April - $24.00
+Date: Mon, 14 Apr 2025 05:02:00 +0000
+
+Thanks for your payment.
+
+Invoice #CB-10443
+Date: 14 Apr 2025
+Plan: Team storage (monthly)
+Amount paid: $24.00 USD
+Card ending 4242

@@ -1,0 +1,12 @@
+From: PixelWorks <invoices@pixelworks-example.eu>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Invoice PW-2025-0314 for your PixelWorks subscription
+Date: Fri, 14 Mar 2025 08:00:00 +0000
+
+Invoice number: PW-2025-0314
+Invoice date: 14.03.2025
+Description: PixelWorks Pro, annual plan
+Net: 49,58 EUR
+VAT (21%): 10,41 EUR
+Total: 59,99 EUR
+Paid by card ending 4242

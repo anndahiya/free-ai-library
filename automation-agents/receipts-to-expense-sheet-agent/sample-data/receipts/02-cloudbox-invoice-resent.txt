@@ -1,0 +1,11 @@
+From: Cloudbox Billing <billing@cloudbox-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Subject: Copy of your invoice CB-10443
+Date: Tue, 4 Mar 2025 09:15:00 +0000
+
+You asked for a copy of your invoice.
+
+Invoice #CB-10443
+Date: 3 Mar 2025
+Plan: Team storage (monthly)
+Amount paid: $24.00 USD

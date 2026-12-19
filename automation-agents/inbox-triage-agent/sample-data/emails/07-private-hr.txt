@@ -1,0 +1,11 @@
+From: Jordan Kim <jordan.kim@northwind-example.com>
+To: Alex Rivera <alex@northwind-example.com>
+Cc: Team Leads <leads@northwind-example.com>, Priya Shah <priya.shah@northwind-example.com>
+Subject: Sick leave next week - can I swap my shifts?
+Date: Mon, 14 Apr 2025 11:05:00 +0000
+
+Hi Alex,
+
+I have a medical procedure on Tuesday and need Tuesday to Thursday off to recover. Could we swap my shifts with Sam, or can you approve the leave? I can bring a doctor's note.
+
+Jordan
