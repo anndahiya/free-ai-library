@@ -1,0 +1,2 @@
+{ "agent": "brennick-service-agent", "owner": "Head of Customer Service",
+  "read": ["crm/", "finance/"], "write_allowed": ["crm/"], "never_alone": ["finance/"] }

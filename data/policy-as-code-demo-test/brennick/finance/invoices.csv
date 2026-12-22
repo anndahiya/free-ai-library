@@ -1,0 +1,3 @@
+invoice,customer,amount,status
+INV-1001,C-204,420.00,paid
+INV-1002,C-204,420.00,paid
